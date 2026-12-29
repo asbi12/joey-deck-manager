@@ -10,3 +10,9 @@ Die ersten acht Bytes bleiben uninterpretiert. Danach folgen Hauptdeck, Fusion u
 Karten.csv enthält die zuordenbaren Datensätze der lokalen data.dat, auch ungenutzte Einträge. [Yugipedia](https://yugipedia.com/wiki/Yu-Gi-Oh%21_Power_of_Chaos%3A_Joey_the_Passion) nennt 771 spielbare Karten. Der Katalog ist keine Freischaltliste. Namen und Werte stammen aus der Installation, die Bitfelder für Typ und Werte wurden anhand bekannter Karten erschlossen. Fehlende Passwörter bleiben leer. Beim Import Passwort als Text behandeln.
 
 Optional erzeugt `python3 katalog.py "/Pfad/zur/data.dat"` den Katalog für diese Spielversion neu. Archivaufbau und Tabellenpositionen sind versionsabhängig.
+
+## Unbekannte Stände vergleichen
+
+`python3 einordnen.py datei1.ydc datei2.ydc` liest die Dateien ohne Import. Die Trefferquote zählt gemeinsame Kopien je Bereich und teilt durch die Summe der jeweils größeren Bereichsgrößen. Eine separate Quote gilt nur fürs Hauptdeck. Bytegleich prüft zusätzlich die Reihenfolge.
+
+Zeitstempel.csv dokumentiert die Änderungszeiten der inhaltsgleichen Originale bei der Bestandsaufnahme. Kopieren oder erneutes Speichern kann sie verändern. Die Reihenfolge 2020 → 2023V4 → 2024V0 → 2024V1 → 2025 → Laptop ist eine Arbeitshypothese. Bei unbekannten Decks zählt das Skript pro Intervall, wie viele Änderungen über den direkten Weg hinaus nötig wären. Ein Austausch, Einfügen oder Entfernen zählt je Bereich einmal. Null bedeutet, dass der Stand auf einem kürzesten Weg liegt. Das beweist weder Datum noch Abstammung. Auch unabhängige Varianten können ähnlich sein.
