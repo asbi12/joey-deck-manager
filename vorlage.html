@@ -1,0 +1,27 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Joey · Deckvergleich</title>
+<style>body{background:#101b28;color:#edf3f9;font:16px system-ui;margin:4% auto;padding:0 4%;max-width:980px}small,h2{color:#eac085}select,input{font:inherit;padding:9px;background:#203449;color:white;border:1px solid #53677d;border-radius:6px;margin:5px}table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:9px 5px;border-bottom:1px solid #304057}th{color:#adbed0}b{color:#64e4be}i{color:#ff998b;font-style:normal}section{overflow:auto}span{color:#acbfd2;font-size:14px}h2{margin-bottom:4px}</style>
+<small>POWER OF CHAOS　/　JOEY THE PASSION</small><h1>Deckvergleich</h1>
+Von <select id="a"></select> → nach <select id="b"></select><p>
+<input id="q" placeholder="Karte oder ID suchen"> <label><input id="diff" type="checkbox">Nur Unterschiede</label>
+<main></main><script>
+const [cards,decks]=DATEN, el=id=>document.getElementById(id)
+for(let id of ['a','b'])for(let n of Object.keys(decks))el(id).add(new Option(n,n))
+el('a').value='AsbisDeck2025';el('b').value='Laptop'
+function render(){
+let html=''
+for(let [j,z] of ['Hauptdeck','Fusion','Side Deck'].entries()){
+let [a,b]=['a','b'].map(id=>decks[el(id).value][j]),sum=o=>Object.values(o).reduce((s,n)=>s+n,0)
+let ids=[...new Set([...Object.keys(a),...Object.keys(b)])].sort((x,y)=>cards[x][0].localeCompare(cards[y][0]))
+let same=ids.reduce((s,x)=>s+Math.min(a[x]||0,b[x]||0),0)
+html+='<h2>'+z+' · '+sum(a)+' → '+sum(b)+'</h2><span>'+same+' gemeinsam　 /　 '+(sum(a)-same)+' entfernt　 /　 '+(sum(b)-same)+' hinzugefügt</span><section><table><tr><th>Karte</th><th>Typ</th><th>ATK / DEF</th><th>Von</th><th>Nach</th><th>±</th></tr>'
+for(let x of ids){
+let [en,de,t,atk,def]=cards[x],m=a[x]||0,n=b[x]||0,d=n-m
+if((el('diff').checked&&!d)||![x,...cards[x]].join(' ').toLowerCase().includes(el('q').value.toLowerCase()))continue
+html+='<tr><td>'+en+'<br><span>'+de+' · #'+x+'</span></td><td>'+t+'</td><td>'+(atk?atk+' / '+def:'–')+'</td><td>'+m+'</td><td>'+n+'</td><td>'+(d>0?'<b>+'+d+'</b>':d?'<i>'+d+'</i>':'')+'</td></tr>'
+}
+html+='</table></section>'
+}
+document.querySelector('main').innerHTML=html
+}
+document.oninput=render;render()
+</script>

@@ -1,0 +1,964 @@
+﻿Deck;Bereich;Anzahl;ID;Englisch;Deutsch;Typ;ATK;DEF;Passwort
+AsbisDeck2020;Hauptdeck;1;742;Barrel Dragon;Pistolendrache;Monster;2600;2200;81480460
+AsbisDeck2020;Hauptdeck;1;751;Jinzo;Jinzo;Monster;2400;1500;77585513
+AsbisDeck2020;Hauptdeck;3;1350;The Fiend Megacyber;Der Unterweltler Mega-Cyber;Monster;2200;1200;66362965
+AsbisDeck2020;Hauptdeck;1;1326;The Legendary Fisherman;Legendärer Fischer;Monster;1850;1600;03643300
+AsbisDeck2020;Hauptdeck;2;1446;Marie the Fallen One;Maria, die Gefallene;Monster;1700;1200;57579381
+AsbisDeck2020;Hauptdeck;1;1256;Rigras Leever;Rigras Leever;Monster;1600;100;39180960
+AsbisDeck2020;Hauptdeck;1;1441;Cure Mermaid;Heilende Nixe;Monster;1500;800;85802526
+AsbisDeck2020;Hauptdeck;1;735;Blast Sphere;Sprengbereich;Monster;1400;1400;26302522
+AsbisDeck2020;Hauptdeck;1;119;Dream Clown;Traumclown;Monster;1200;900;13215230
+AsbisDeck2020;Hauptdeck;1;255;Dimensional Warrior;Dimensionaler Krieger;Monster;1200;1000;37043180
+AsbisDeck2020;Hauptdeck;1;579;Patrol Robo;Spähroboter;Monster;1100;900;76775123
+AsbisDeck2020;Hauptdeck;1;573;Witch of the Black Forest;Hexe vom schwarzen Wald;Monster;1100;1200;78010363
+AsbisDeck2020;Hauptdeck;3;1115;Nimble Momonga;Flinker Momonga;Monster;1000;100;22567609
+AsbisDeck2020;Hauptdeck;1;47;Sangan;Sangan;Monster;1000;600;26202165
+AsbisDeck2020;Hauptdeck;1;1106;Cyber Jar;Cyberdose;Monster;900;900;34124316
+AsbisDeck2020;Hauptdeck;1;101;Mask of Darkness;Maske der Finsternis;Monster;900;400;28933734
+AsbisDeck2020;Hauptdeck;1;198;Penguin Knight;Pinguinritter;Monster;900;800;36039163
+AsbisDeck2020;Hauptdeck;2;1163;Morphing Jar #2;Verwandlungskrug #2;Monster;800;700;79106360
+AsbisDeck2020;Hauptdeck;3;601;Penguin Soldier;Pinguinsoldat;Monster;750;500;93920745
+AsbisDeck2020;Hauptdeck;3;561;Needle Worm;Nadelwurm;Monster;750;600;81843628
+AsbisDeck2020;Hauptdeck;1;419;Cyber-Stein;Cyberkrug;Monster;700;500;69015963
+AsbisDeck2020;Hauptdeck;2;590;Morphing Jar;Verwandlungskrug;Monster;700;600;33508719
+AsbisDeck2020;Hauptdeck;2;1116;Spear Cretin;Speer-Idiot;Monster;500;500;58551308
+AsbisDeck2020;Hauptdeck;1;500;Man-Eater Bug;Menschenfresserkäfer;Monster;450;600;54652250
+AsbisDeck2020;Hauptdeck;1;474;Sinister Serpent;Böse Schlange;Monster;300;250;08131171
+AsbisDeck2020;Hauptdeck;1;427;Magician of Faith;Magier des Glaubens;Monster;300;400;31560081
+AsbisDeck2020;Hauptdeck;1;1107;Banisher of the Light;Verbanner des Lichts;Monster;100;2000;61528025
+AsbisDeck2020;Hauptdeck;1;1246;Copycat;Nachäffer;Monster;0;0;26376390
+AsbisDeck2020;Hauptdeck;1;1027;Change of Heart;Überläufer;Zauber;;;04031928
+AsbisDeck2020;Hauptdeck;3;1079;Mystical Space Typhoon;Mystischer Raum-Taifun;Zauber;;;05318639
+AsbisDeck2020;Hauptdeck;1;335;Dark Hole;Schwarzes Loch;Zauber;;;53129443
+AsbisDeck2020;Hauptdeck;1;1080;Giant Trunade;Riesen-Trunade;Zauber;;;42703248
+AsbisDeck2020;Hauptdeck;1;1063;Gravekeeper's Servant;Grabwächters Diener;Zauber;;;16762927
+AsbisDeck2020;Hauptdeck;1;671;Harpie's Feather Duster;Harpies Staubwedel;Zauber;;;18144506
+AsbisDeck2020;Hauptdeck;1;1061;Heavy Storm;Schwerer Sturm;Zauber;;;19613556
+AsbisDeck2020;Hauptdeck;1;656;Megamorph;Megawandler;Zauber;;;22046459
+AsbisDeck2020;Hauptdeck;1;1008;Monster Reborn;Wiedergeburt;Zauber;;;83764718
+AsbisDeck2020;Hauptdeck;1;1221;Card Destruction;Kartenzerstörung;Zauber;;;72892473
+AsbisDeck2020;Hauptdeck;1;1157;Nobleman of Crossout;Adliger der Auslöschung;Zauber;;;71044499
+AsbisDeck2020;Hauptdeck;1;1081;Painful Choice;Qual der Wahl;Zauber;;;74191942
+AsbisDeck2020;Hauptdeck;1;336;Raigeki;Raigeki;Zauber;;;12580477
+AsbisDeck2020;Hauptdeck;1;1024;Soul Release;Seelenerlöser;Zauber;;;05758500
+AsbisDeck2020;Hauptdeck;1;1042;Sword of Deep-Seated;Schwert der Tiefliegenden;Zauber;;;98495314
+AsbisDeck2020;Hauptdeck;1;347;Swords of Revealing Light;Verräterische Schwerter;Zauber;;;72302403
+AsbisDeck2020;Hauptdeck;1;1023;Tribute to The Doomed;Ehrung der Verdammten;Zauber;;;79759861
+AsbisDeck2020;Hauptdeck;1;333;Umi;Umi;Zauber;;;22702055
+AsbisDeck2020;Hauptdeck;1;1095;Call Of The Haunted;Ruf der Gejagten;Falle;;;97077563
+AsbisDeck2020;Hauptdeck;1;1150;Ceasefire;Waffenstillstand;Falle;;;36468556
+AsbisDeck2020;Hauptdeck;1;1098;Enchanted Javelin;Verzauberter Speer;Falle;;;96355986
+AsbisDeck2020;Hauptdeck;1;1092;Gift of The Mystical Elf;Gabe der Mystischen Elfe;Falle;;;98299011
+AsbisDeck2020;Hauptdeck;2;1323;Gravity Bind;Schwerkraftbindung;Falle;;;85742772
+AsbisDeck2020;Hauptdeck;1;1154;Imperial Order;Kaiserlicher Befehl;Falle;;;61740673
+AsbisDeck2020;Hauptdeck;1;1321;Magic Drain;Magischer Abfluss;Falle;;;59344077
+AsbisDeck2020;Hauptdeck;2;1029;Magic Jammer;Magische Störung;Falle;;;77414722
+AsbisDeck2020;Hauptdeck;1;1056;Mirror Force;Spiegelkraft;Falle;;;44095762
+AsbisDeck2020;Hauptdeck;1;960;Negate Attack;Angriff vereiteln;Falle;;;14315573
+AsbisDeck2020;Hauptdeck;1;1033;Royal Decree;Königlicher Erlass;Falle;;;51452091
+AsbisDeck2020;Hauptdeck;3;1030;Seven Tools of the Bandit;Sieben Werkzeuge des Banditen;Falle;;;03819470
+AsbisDeck2020;Hauptdeck;1;1028;Solemn Judgment;Feierliches Urteil;Falle;;;41420027
+AsbisDeck2020;Hauptdeck;2;1305;Solemn Wishes;Feierliche Wünsche;Falle;;;35346968
+AsbisDeck2020;Hauptdeck;1;1425;Torrential Tribute;Reißender Tribut;Falle;;;53582587
+AsbisDeck2020;Fusion;2;379;Blue-Eyes Ultimate Dragon;Letzter blauäugiger Drache;Monster;4500;3800;
+AsbisDeck2020;Fusion;2;216;B. Skull Dragon;Schw. Totenkopfdrache;Monster;3200;2500;
+AsbisDeck2020;Fusion;3;612;Twin-Headed Thunder Dragon;Doppelköpfiger Donnerdrache;Monster;2800;2100;54752875
+AsbisDeck2020;Fusion;1;1526;The Last Warrior from Another Planet;Letzter Krieger eines anderen Planeten;Monster;2350;2300;86099788
+AsbisDeck2020;Fusion;3;1334;Thousand-Eyes Restrict;Tausendäugiges Opfer;Monster;0;0;63519819
+AsbisDeck2020;Side;1;165;Mysterious Puppeteer;Mysteriöser Puppenspieler;Monster;1000;1500;54098121
+AsbisDeck2020;Side;1;610;Hiro's Shadow Scout;Hiros Schattenspäher;Monster;650;500;81863068
+AsbisDeck2020;Side;1;1170;Kiseitai;Kiseitai;Monster;300;800;04266839
+AsbisDeck2020;Side;1;1437;Spirit of the Breeze;Geist der Brise;Monster;0;1800;53530069
+AsbisDeck2020;Side;1;1121;Ceremonial Bell;Zeremonienglocke;Monster;0;1850;20228463
+AsbisDeck2020;Side;1;968;Graceful Charity;Anmutige Barmherzigkeit;Zauber;;;79571449
+AsbisDeck2020;Side;1;1054;Last Will;Letzter Wille;Zauber;;;85602018
+AsbisDeck2020;Side;1;1042;Sword of Deep-Seated;Schwert der Tiefliegenden;Zauber;;;98495314
+AsbisDeck2020;Side;1;1077;The Forceful Sentry;Starker Wachposten;Zauber;;;42829885
+AsbisDeck2020;Side;1;1449;United We Stand;Gemeinsam sind wir stark;Zauber;;;56747793
+AsbisDeck2020;Side;1;303;Axe of Despair;Axt der Verzweiflung;Zauber;;;40619825
+AsbisDeck2020;Side;1;1548;Ekibyo Drakmord;Ekibyo Drakmord;Zauber;;;69954399
+AsbisDeck2020;Side;1;1094;Dust Tornado;Staubtornado;Falle;;;60082869
+AsbisDeck2023V4;Hauptdeck;1;742;Barrel Dragon;Pistolendrache;Monster;2600;2200;81480460
+AsbisDeck2023V4;Hauptdeck;1;751;Jinzo;Jinzo;Monster;2400;1500;77585513
+AsbisDeck2023V4;Hauptdeck;2;1350;The Fiend Megacyber;Der Unterweltler Mega-Cyber;Monster;2200;1200;66362965
+AsbisDeck2023V4;Hauptdeck;1;1111;Flash Assailant;Blitzangreifer;Monster;2000;2000;96890582
+AsbisDeck2023V4;Hauptdeck;2;1446;Marie the Fallen One;Maria, die Gefallene;Monster;1700;1200;57579381
+AsbisDeck2023V4;Hauptdeck;1;1256;Rigras Leever;Rigras Leever;Monster;1600;100;39180960
+AsbisDeck2023V4;Hauptdeck;1;796;Total Defense Shogun;Völlige-Abwehr-Shogun;Monster;1550;2500;75372290
+AsbisDeck2023V4;Hauptdeck;1;1441;Cure Mermaid;Heilende Nixe;Monster;1500;800;85802526
+AsbisDeck2023V4;Hauptdeck;1;119;Dream Clown;Traumclown;Monster;1200;900;13215230
+AsbisDeck2023V4;Hauptdeck;1;255;Dimensional Warrior;Dimensionaler Krieger;Monster;1200;1000;37043180
+AsbisDeck2023V4;Hauptdeck;1;579;Patrol Robo;Spähroboter;Monster;1100;900;76775123
+AsbisDeck2023V4;Hauptdeck;1;573;Witch of the Black Forest;Hexe vom schwarzen Wald;Monster;1100;1200;78010363
+AsbisDeck2023V4;Hauptdeck;3;1115;Nimble Momonga;Flinker Momonga;Monster;1000;100;22567609
+AsbisDeck2023V4;Hauptdeck;1;47;Sangan;Sangan;Monster;1000;600;26202165
+AsbisDeck2023V4;Hauptdeck;1;1049;Wall of Illusion;Wand der Illusionen;Monster;1000;1850;13945283
+AsbisDeck2023V4;Hauptdeck;2;198;Penguin Knight;Pinguinritter;Monster;900;800;36039163
+AsbisDeck2023V4;Hauptdeck;1;101;Mask of Darkness;Maske der Finsternis;Monster;900;400;28933734
+AsbisDeck2023V4;Hauptdeck;1;1106;Cyber Jar;Cyberdose;Monster;900;900;34124316
+AsbisDeck2023V4;Hauptdeck;1;1163;Morphing Jar #2;Verwandlungskrug #2;Monster;800;700;79106360
+AsbisDeck2023V4;Hauptdeck;3;601;Penguin Soldier;Pinguinsoldat;Monster;750;500;93920745
+AsbisDeck2023V4;Hauptdeck;3;561;Needle Worm;Nadelwurm;Monster;750;600;81843628
+AsbisDeck2023V4;Hauptdeck;1;419;Cyber-Stein;Cyberkrug;Monster;700;500;69015963
+AsbisDeck2023V4;Hauptdeck;2;590;Morphing Jar;Verwandlungskrug;Monster;700;600;33508719
+AsbisDeck2023V4;Hauptdeck;2;1116;Spear Cretin;Speer-Idiot;Monster;500;500;58551308
+AsbisDeck2023V4;Hauptdeck;1;500;Man-Eater Bug;Menschenfresserkäfer;Monster;450;600;54652250
+AsbisDeck2023V4;Hauptdeck;1;427;Magician of Faith;Magier des Glaubens;Monster;300;400;31560081
+AsbisDeck2023V4;Hauptdeck;1;474;Sinister Serpent;Böse Schlange;Monster;300;250;08131171
+AsbisDeck2023V4;Hauptdeck;1;1107;Banisher of the Light;Verbanner des Lichts;Monster;100;2000;61528025
+AsbisDeck2023V4;Hauptdeck;1;1246;Copycat;Nachäffer;Monster;0;0;26376390
+AsbisDeck2023V4;Hauptdeck;1;1221;Card Destruction;Kartenzerstörung;Zauber;;;72892473
+AsbisDeck2023V4;Hauptdeck;1;1027;Change of Heart;Überläufer;Zauber;;;04031928
+AsbisDeck2023V4;Hauptdeck;1;1069;Chorus of Sanctuary;Chor der heiligen Stätte;Zauber;;;81380218
+AsbisDeck2023V4;Hauptdeck;1;335;Dark Hole;Schwarzes Loch;Zauber;;;53129443
+AsbisDeck2023V4;Hauptdeck;1;1313;Fairy Meteor Crush;Elfenmeteoreinschlag;Zauber;;;97687912
+AsbisDeck2023V4;Hauptdeck;1;1080;Giant Trunade;Riesen-Trunade;Zauber;;;42703248
+AsbisDeck2023V4;Hauptdeck;1;968;Graceful Charity;Anmutige Barmherzigkeit;Zauber;;;79571449
+AsbisDeck2023V4;Hauptdeck;1;1063;Gravekeeper's Servant;Grabwächters Diener;Zauber;;;16762927
+AsbisDeck2023V4;Hauptdeck;1;671;Harpie's Feather Duster;Harpies Staubwedel;Zauber;;;18144506
+AsbisDeck2023V4;Hauptdeck;1;1061;Heavy Storm;Schwerer Sturm;Zauber;;;19613556
+AsbisDeck2023V4;Hauptdeck;1;656;Megamorph;Megawandler;Zauber;;;22046459
+AsbisDeck2023V4;Hauptdeck;1;1008;Monster Reborn;Wiedergeburt;Zauber;;;83764718
+AsbisDeck2023V4;Hauptdeck;2;1079;Mystical Space Typhoon;Mystischer Raum-Taifun;Zauber;;;05318639
+AsbisDeck2023V4;Hauptdeck;1;1157;Nobleman of Crossout;Adliger der Auslöschung;Zauber;;;71044499
+AsbisDeck2023V4;Hauptdeck;1;1010;Pot of Greed;Topf der Gier;Zauber;;;55144522
+AsbisDeck2023V4;Hauptdeck;1;336;Raigeki;Raigeki;Zauber;;;12580477
+AsbisDeck2023V4;Hauptdeck;1;1024;Soul Release;Seelenerlöser;Zauber;;;05758500
+AsbisDeck2023V4;Hauptdeck;1;1042;Sword of Deep-Seated;Schwert der Tiefliegenden;Zauber;;;98495314
+AsbisDeck2023V4;Hauptdeck;1;347;Swords of Revealing Light;Verräterische Schwerter;Zauber;;;72302403
+AsbisDeck2023V4;Hauptdeck;1;1095;Call Of The Haunted;Ruf der Gejagten;Falle;;;97077563
+AsbisDeck2023V4;Hauptdeck;1;1150;Ceasefire;Waffenstillstand;Falle;;;36468556
+AsbisDeck2023V4;Hauptdeck;1;1098;Enchanted Javelin;Verzauberter Speer;Falle;;;96355986
+AsbisDeck2023V4;Hauptdeck;1;1092;Gift of The Mystical Elf;Gabe der Mystischen Elfe;Falle;;;98299011
+AsbisDeck2023V4;Hauptdeck;1;1323;Gravity Bind;Schwerkraftbindung;Falle;;;85742772
+AsbisDeck2023V4;Hauptdeck;1;1031;Horn of Heaven;Horn des Himmels;Falle;;;98069388
+AsbisDeck2023V4;Hauptdeck;1;1154;Imperial Order;Kaiserlicher Befehl;Falle;;;61740673
+AsbisDeck2023V4;Hauptdeck;1;1321;Magic Drain;Magischer Abfluss;Falle;;;59344077
+AsbisDeck2023V4;Hauptdeck;2;1029;Magic Jammer;Magische Störung;Falle;;;77414722
+AsbisDeck2023V4;Hauptdeck;1;1056;Mirror Force;Spiegelkraft;Falle;;;44095762
+AsbisDeck2023V4;Hauptdeck;1;960;Negate Attack;Angriff vereiteln;Falle;;;14315573
+AsbisDeck2023V4;Hauptdeck;1;1530;Royal Command;Königlicher Befehl;Falle;;;33950246
+AsbisDeck2023V4;Hauptdeck;2;1030;Seven Tools of the Bandit;Sieben Werkzeuge des Banditen;Falle;;;03819470
+AsbisDeck2023V4;Hauptdeck;1;1532;Skull Lair;Totenkopfhöhle;Falle;;;06733059
+AsbisDeck2023V4;Hauptdeck;1;1028;Solemn Judgment;Feierliches Urteil;Falle;;;41420027
+AsbisDeck2023V4;Hauptdeck;2;1305;Solemn Wishes;Feierliche Wünsche;Falle;;;35346968
+AsbisDeck2023V4;Hauptdeck;1;1425;Torrential Tribute;Reißender Tribut;Falle;;;53582587
+AsbisDeck2023V4;Fusion;2;379;Blue-Eyes Ultimate Dragon;Letzter blauäugiger Drache;Monster;4500;3800;
+AsbisDeck2023V4;Fusion;2;216;B. Skull Dragon;Schw. Totenkopfdrache;Monster;3200;2500;
+AsbisDeck2023V4;Fusion;2;612;Twin-Headed Thunder Dragon;Doppelköpfiger Donnerdrache;Monster;2800;2100;54752875
+AsbisDeck2023V4;Fusion;1;1526;The Last Warrior from Another Planet;Letzter Krieger eines anderen Planeten;Monster;2350;2300;86099788
+AsbisDeck2023V4;Fusion;3;1334;Thousand-Eyes Restrict;Tausendäugiges Opfer;Monster;0;0;63519819
+AsbisDeck2023V4;Side;1;1170;Kiseitai;Kiseitai;Monster;300;800;04266839
+AsbisDeck2023V4;Side;1;1121;Ceremonial Bell;Zeremonienglocke;Monster;0;1850;20228463
+AsbisDeck2023V4;Side;1;1312;Cold Wave;Kalte Welle;Zauber;;;60682203
+AsbisDeck2023V4;Side;1;1077;The Forceful Sentry;Starker Wachposten;Zauber;;;42829885
+AsbisDeck2023V4;Side;1;1548;Ekibyo Drakmord;Ekibyo Drakmord;Zauber;;;69954399
+AsbisDeck2023V4;Side;1;1449;United We Stand;Gemeinsam sind wir stark;Zauber;;;56747793
+AsbisDeck2023V4;Side;1;303;Axe of Despair;Axt der Verzweiflung;Zauber;;;40619825
+AsbisDeck2023V4;Side;1;1070;Confiscation;Beschlagnahme;Zauber;;;17375316
+AsbisDeck2023V4;Side;1;650;Kunai with Chain;Kunai mit Kette;Falle;;;37390589
+AsbisDeck2023V4;Side;1;1152;Respect Play;Ritterliches Spiel;Falle;;;08951260
+AsbisDeck2023V4;Side;1;1325;Shadow of Eyes;Augenschatten;Falle;;;58621589
+AsbisDeck2023V4;Side;1;1306;Skull Invitation;Totenkopfaufforderung;Falle;;;98139712
+AsbisDeck2023V4;Side;1;1094;Dust Tornado;Staubtornado;Falle;;;60082869
+AsbisDeck2023V4;Side;1;1323;Gravity Bind;Schwerkraftbindung;Falle;;;85742772
+AsbisDeck2024V0;Hauptdeck;1;766;Blue-Eyes Toon Dragon;Blauäugiger Toon-Drache;Monster;3000;2500;53183600
+AsbisDeck2024V0;Hauptdeck;1;742;Barrel Dragon;Pistolendrache;Monster;2600;2200;81480460
+AsbisDeck2024V0;Hauptdeck;1;728;Toon Summoned Skull;Herbeigerufener Toon-Schädel;Monster;2500;1200;91842653
+AsbisDeck2024V0;Hauptdeck;1;751;Jinzo;Jinzo;Monster;2400;1500;77585513
+AsbisDeck2024V0;Hauptdeck;1;1350;The Fiend Megacyber;Der Unterweltler Mega-Cyber;Monster;2200;1200;66362965
+AsbisDeck2024V0;Hauptdeck;1;744;Panther Warrior;Pantherkrieger;Monster;2000;1600;42035044
+AsbisDeck2024V0;Hauptdeck;2;1446;Marie the Fallen One;Maria, die Gefallene;Monster;1700;1200;57579381
+AsbisDeck2024V0;Hauptdeck;1;1256;Rigras Leever;Rigras Leever;Monster;1600;100;39180960
+AsbisDeck2024V0;Hauptdeck;1;796;Total Defense Shogun;Völlige-Abwehr-Shogun;Monster;1550;2500;75372290
+AsbisDeck2024V0;Hauptdeck;1;461;The Immortal of Thunder;Unsterblicher des Donners;Monster;1500;1300;84926738
+AsbisDeck2024V0;Hauptdeck;1;1441;Cure Mermaid;Heilende Nixe;Monster;1500;800;85802526
+AsbisDeck2024V0;Hauptdeck;1;1253;Kinetic Soldier;Kinetischer Soldat;Monster;1350;1800;79853073
+AsbisDeck2024V0;Hauptdeck;1;119;Dream Clown;Traumclown;Monster;1200;900;13215230
+AsbisDeck2024V0;Hauptdeck;1;573;Witch of the Black Forest;Hexe vom schwarzen Wald;Monster;1100;1200;78010363
+AsbisDeck2024V0;Hauptdeck;1;579;Patrol Robo;Spähroboter;Monster;1100;900;76775123
+AsbisDeck2024V0;Hauptdeck;1;1049;Wall of Illusion;Wand der Illusionen;Monster;1000;1850;13945283
+AsbisDeck2024V0;Hauptdeck;1;47;Sangan;Sangan;Monster;1000;600;26202165
+AsbisDeck2024V0;Hauptdeck;1;88;Catapult Turtle;Katapult-Schildkröte;Monster;1000;2000;95727991
+AsbisDeck2024V0;Hauptdeck;1;101;Mask of Darkness;Maske der Finsternis;Monster;900;400;28933734
+AsbisDeck2024V0;Hauptdeck;1;1106;Cyber Jar;Cyberdose;Monster;900;900;34124316
+AsbisDeck2024V0;Hauptdeck;1;198;Penguin Knight;Pinguinritter;Monster;900;800;36039163
+AsbisDeck2024V0;Hauptdeck;1;1163;Morphing Jar #2;Verwandlungskrug #2;Monster;800;700;79106360
+AsbisDeck2024V0;Hauptdeck;2;561;Needle Worm;Nadelwurm;Monster;750;600;81843628
+AsbisDeck2024V0;Hauptdeck;2;601;Penguin Soldier;Pinguinsoldat;Monster;750;500;93920745
+AsbisDeck2024V0;Hauptdeck;1;590;Morphing Jar;Verwandlungskrug;Monster;700;600;33508719
+AsbisDeck2024V0;Hauptdeck;1;419;Cyber-Stein;Cyberkrug;Monster;700;500;69015963
+AsbisDeck2024V0;Hauptdeck;2;1116;Spear Cretin;Speer-Idiot;Monster;500;500;58551308
+AsbisDeck2024V0;Hauptdeck;1;500;Man-Eater Bug;Menschenfresserkäfer;Monster;450;600;54652250
+AsbisDeck2024V0;Hauptdeck;1;427;Magician of Faith;Magier des Glaubens;Monster;300;400;31560081
+AsbisDeck2024V0;Hauptdeck;1;474;Sinister Serpent;Böse Schlange;Monster;300;250;08131171
+AsbisDeck2024V0;Hauptdeck;1;1107;Banisher of the Light;Verbanner des Lichts;Monster;100;2000;61528025
+AsbisDeck2024V0;Hauptdeck;1;1246;Copycat;Nachäffer;Monster;0;0;26376390
+AsbisDeck2024V0;Hauptdeck;1;1221;Card Destruction;Kartenzerstörung;Zauber;;;72892473
+AsbisDeck2024V0;Hauptdeck;1;335;Dark Hole;Schwarzes Loch;Zauber;;;53129443
+AsbisDeck2024V0;Hauptdeck;1;1545;Bait Doll;Köderpuppe;Zauber;;;07165085
+AsbisDeck2024V0;Hauptdeck;1;1549;Miracle Dig;Wundergrube;Zauber;;;06343408
+AsbisDeck2024V0;Hauptdeck;1;1319;Dimensionhole;Dimensionsloch;Zauber;;;22959079
+AsbisDeck2024V0;Hauptdeck;1;1313;Fairy Meteor Crush;Elfenmeteoreinschlag;Zauber;;;97687912
+AsbisDeck2024V0;Hauptdeck;1;1080;Giant Trunade;Riesen-Trunade;Zauber;;;42703248
+AsbisDeck2024V0;Hauptdeck;1;671;Harpie's Feather Duster;Harpies Staubwedel;Zauber;;;18144506
+AsbisDeck2024V0;Hauptdeck;1;1061;Heavy Storm;Schwerer Sturm;Zauber;;;19613556
+AsbisDeck2024V0;Hauptdeck;1;313;Horn of the Unicorn;Horn des Einhorns;Zauber;;;64047146
+AsbisDeck2024V0;Hauptdeck;1;1352;Insect Barrier;Insektensperre;Zauber;;;23615409
+AsbisDeck2024V0;Hauptdeck;1;656;Megamorph;Megawandler;Zauber;;;22046459
+AsbisDeck2024V0;Hauptdeck;1;1027;Change of Heart;Überläufer;Zauber;;;04031928
+AsbisDeck2024V0;Hauptdeck;1;1008;Monster Reborn;Wiedergeburt;Zauber;;;83764718
+AsbisDeck2024V0;Hauptdeck;2;1079;Mystical Space Typhoon;Mystischer Raum-Taifun;Zauber;;;05318639
+AsbisDeck2024V0;Hauptdeck;1;1157;Nobleman of Crossout;Adliger der Auslöschung;Zauber;;;71044499
+AsbisDeck2024V0;Hauptdeck;1;1158;Nobleman of Extermination;Adliger der Vernichtung;Zauber;;;17449108
+AsbisDeck2024V0;Hauptdeck;1;1081;Painful Choice;Qual der Wahl;Zauber;;;74191942
+AsbisDeck2024V0;Hauptdeck;1;1160;Premature Burial;Voreiliges Begräbnis;Zauber;;;70828912
+AsbisDeck2024V0;Hauptdeck;1;336;Raigeki;Raigeki;Zauber;;;12580477
+AsbisDeck2024V0;Hauptdeck;1;1068;Snatch Steal;Schnappstahl;Zauber;;;45986603
+AsbisDeck2024V0;Hauptdeck;1;1024;Soul Release;Seelenerlöser;Zauber;;;05758500
+AsbisDeck2024V0;Hauptdeck;1;1042;Sword of Deep-Seated;Schwert der Tiefliegenden;Zauber;;;98495314
+AsbisDeck2024V0;Hauptdeck;1;1023;Tribute to The Doomed;Ehrung der Verdammten;Zauber;;;79759861
+AsbisDeck2024V0;Hauptdeck;1;1449;United We Stand;Gemeinsam sind wir stark;Zauber;;;56747793
+AsbisDeck2024V0;Hauptdeck;1;1095;Call Of The Haunted;Ruf der Gejagten;Falle;;;97077563
+AsbisDeck2024V0;Hauptdeck;1;1150;Ceasefire;Waffenstillstand;Falle;;;36468556
+AsbisDeck2024V0;Hauptdeck;1;1145;DNA Surgery;DNA-Operation;Falle;;;74701381
+AsbisDeck2024V0;Hauptdeck;1;1094;Dust Tornado;Staubtornado;Falle;;;60082869
+AsbisDeck2024V0;Hauptdeck;1;1323;Gravity Bind;Schwerkraftbindung;Falle;;;85742772
+AsbisDeck2024V0;Hauptdeck;1;1154;Imperial Order;Kaiserlicher Befehl;Falle;;;61740673
+AsbisDeck2024V0;Hauptdeck;1;1321;Magic Drain;Magischer Abfluss;Falle;;;59344077
+AsbisDeck2024V0;Hauptdeck;2;1029;Magic Jammer;Magische Störung;Falle;;;77414722
+AsbisDeck2024V0;Hauptdeck;1;1056;Mirror Force;Spiegelkraft;Falle;;;44095762
+AsbisDeck2024V0;Hauptdeck;1;960;Negate Attack;Angriff vereiteln;Falle;;;14315573
+AsbisDeck2024V0;Hauptdeck;2;1030;Seven Tools of the Bandit;Sieben Werkzeuge des Banditen;Falle;;;03819470
+AsbisDeck2024V0;Hauptdeck;1;1532;Skull Lair;Totenkopfhöhle;Falle;;;06733059
+AsbisDeck2024V0;Hauptdeck;1;1028;Solemn Judgment;Feierliches Urteil;Falle;;;41420027
+AsbisDeck2024V0;Hauptdeck;2;1305;Solemn Wishes;Feierliche Wünsche;Falle;;;35346968
+AsbisDeck2024V0;Hauptdeck;1;1425;Torrential Tribute;Reißender Tribut;Falle;;;53582587
+AsbisDeck2024V0;Fusion;2;379;Blue-Eyes Ultimate Dragon;Letzter blauäugiger Drache;Monster;4500;3800;
+AsbisDeck2024V0;Fusion;2;216;B. Skull Dragon;Schw. Totenkopfdrache;Monster;3200;2500;
+AsbisDeck2024V0;Fusion;2;612;Twin-Headed Thunder Dragon;Doppelköpfiger Donnerdrache;Monster;2800;2100;54752875
+AsbisDeck2024V0;Fusion;1;1526;The Last Warrior from Another Planet;Letzter Krieger eines anderen Planeten;Monster;2350;2300;86099788
+AsbisDeck2024V0;Fusion;3;1334;Thousand-Eyes Restrict;Tausendäugiges Opfer;Monster;0;0;63519819
+AsbisDeck2024V0;Side;1;1351;Gearfried the Iron Knight;Gerfried, Eisenritter;Monster;1800;1600;00423705
+AsbisDeck2024V0;Side;1;1438;Dancing Fairy;Tanzender Elf;Monster;1700;1000;90925163
+AsbisDeck2024V0;Side;1;1123;Mystic Tomato;Mystische Tomate;Monster;1400;1100;83011277
+AsbisDeck2024V0;Side;1;1525;Maryokutai;Maryokutai;Monster;900;900;71466592
+AsbisDeck2024V0;Side;1;483;Ameba;Ameba;Monster;300;350;95174353
+AsbisDeck2024V0;Side;1;1320;Ground Collapse;Bodeneinsturz;Zauber;;;90502999
+AsbisDeck2024V0;Side;1;1162;Prohibition;Verbot;Zauber;;;43711255
+AsbisDeck2024V0;Side;1;1450;Mage Power;Magie-Kraft;Zauber;;;83746708
+AsbisDeck2024V0;Side;1;1131;Messenger of Peace;Friedensbote;Zauber;;;44656491
+AsbisDeck2024V0;Side;1;1213;Mystic Box;Mystische Box;Zauber;;;25774450
+AsbisDeck2024V0;Side;1;1429;Card of Safe Return;Karte d. sicheren Wiederkehr;Zauber;;;57953380
+AsbisDeck2024V0;Side;1;1902;Scapegoat;Sündenbock;Zauber;;;
+AsbisDeck2024V0;Side;1;1539;Spiritualism;Spiritismus;Zauber;;;15866454
+AsbisDeck2024V0;Side;1;1538;The Dark Door;Dunkle Tür;Zauber;;;30606547
+AsbisDeck2024V0;Side;1;954;Toon World;Toon-Welt;Zauber;;;15259703
+AsbisDeck2024V1;Hauptdeck;1;798;Cyber-Tech Alligator;Cybertech-Alligator;Monster;2500;1600;48766543
+AsbisDeck2024V1;Hauptdeck;1;742;Barrel Dragon;Pistolendrache;Monster;2600;2200;81480460
+AsbisDeck2024V1;Hauptdeck;1;751;Jinzo;Jinzo;Monster;2400;1500;77585513
+AsbisDeck2024V1;Hauptdeck;1;1344;Goblin Attack Force;Goblin Angriffstrupp;Monster;2300;0;78658564
+AsbisDeck2024V1;Hauptdeck;1;1350;The Fiend Megacyber;Der Unterweltler Mega-Cyber;Monster;2200;1200;66362965
+AsbisDeck2024V1;Hauptdeck;1;1242;Beast of Gilfer;Bestie von Gilfer;Monster;2200;2500;50287060
+AsbisDeck2024V1;Hauptdeck;2;1446;Marie the Fallen One;Maria, die Gefallene;Monster;1700;1200;57579381
+AsbisDeck2024V1;Hauptdeck;1;796;Total Defense Shogun;Völlige-Abwehr-Shogun;Monster;1550;2500;75372290
+AsbisDeck2024V1;Hauptdeck;1;1441;Cure Mermaid;Heilende Nixe;Monster;1500;800;85802526
+AsbisDeck2024V1;Hauptdeck;1;1253;Kinetic Soldier;Kinetischer Soldat;Monster;1350;1800;79853073
+AsbisDeck2024V1;Hauptdeck;1;119;Dream Clown;Traumclown;Monster;1200;900;13215230
+AsbisDeck2024V1;Hauptdeck;1;573;Witch of the Black Forest;Hexe vom schwarzen Wald;Monster;1100;1200;78010363
+AsbisDeck2024V1;Hauptdeck;1;579;Patrol Robo;Spähroboter;Monster;1100;900;76775123
+AsbisDeck2024V1;Hauptdeck;1;88;Catapult Turtle;Katapult-Schildkröte;Monster;1000;2000;95727991
+AsbisDeck2024V1;Hauptdeck;1;47;Sangan;Sangan;Monster;1000;600;26202165
+AsbisDeck2024V1;Hauptdeck;1;1049;Wall of Illusion;Wand der Illusionen;Monster;1000;1850;13945283
+AsbisDeck2024V1;Hauptdeck;1;198;Penguin Knight;Pinguinritter;Monster;900;800;36039163
+AsbisDeck2024V1;Hauptdeck;1;1106;Cyber Jar;Cyberdose;Monster;900;900;34124316
+AsbisDeck2024V1;Hauptdeck;1;101;Mask of Darkness;Maske der Finsternis;Monster;900;400;28933734
+AsbisDeck2024V1;Hauptdeck;1;1163;Morphing Jar #2;Verwandlungskrug #2;Monster;800;700;79106360
+AsbisDeck2024V1;Hauptdeck;2;561;Needle Worm;Nadelwurm;Monster;750;600;81843628
+AsbisDeck2024V1;Hauptdeck;2;601;Penguin Soldier;Pinguinsoldat;Monster;750;500;93920745
+AsbisDeck2024V1;Hauptdeck;1;419;Cyber-Stein;Cyberkrug;Monster;700;500;69015963
+AsbisDeck2024V1;Hauptdeck;1;590;Morphing Jar;Verwandlungskrug;Monster;700;600;33508719
+AsbisDeck2024V1;Hauptdeck;2;1116;Spear Cretin;Speer-Idiot;Monster;500;500;58551308
+AsbisDeck2024V1;Hauptdeck;1;500;Man-Eater Bug;Menschenfresserkäfer;Monster;450;600;54652250
+AsbisDeck2024V1;Hauptdeck;1;474;Sinister Serpent;Böse Schlange;Monster;300;250;08131171
+AsbisDeck2024V1;Hauptdeck;1;427;Magician of Faith;Magier des Glaubens;Monster;300;400;31560081
+AsbisDeck2024V1;Hauptdeck;1;1107;Banisher of the Light;Verbanner des Lichts;Monster;100;2000;61528025
+AsbisDeck2024V1;Hauptdeck;1;1246;Copycat;Nachäffer;Monster;0;0;26376390
+AsbisDeck2024V1;Hauptdeck;1;1027;Change of Heart;Überläufer;Zauber;;;04031928
+AsbisDeck2024V1;Hauptdeck;1;1319;Dimensionhole;Dimensionsloch;Zauber;;;22959079
+AsbisDeck2024V1;Hauptdeck;1;1313;Fairy Meteor Crush;Elfenmeteoreinschlag;Zauber;;;97687912
+AsbisDeck2024V1;Hauptdeck;1;1080;Giant Trunade;Riesen-Trunade;Zauber;;;42703248
+AsbisDeck2024V1;Hauptdeck;1;1221;Card Destruction;Kartenzerstörung;Zauber;;;72892473
+AsbisDeck2024V1;Hauptdeck;1;1008;Monster Reborn;Wiedergeburt;Zauber;;;83764718
+AsbisDeck2024V1;Hauptdeck;1;671;Harpie's Feather Duster;Harpies Staubwedel;Zauber;;;18144506
+AsbisDeck2024V1;Hauptdeck;1;1061;Heavy Storm;Schwerer Sturm;Zauber;;;19613556
+AsbisDeck2024V1;Hauptdeck;1;313;Horn of the Unicorn;Horn des Einhorns;Zauber;;;64047146
+AsbisDeck2024V1;Hauptdeck;1;1352;Insect Barrier;Insektensperre;Zauber;;;23615409
+AsbisDeck2024V1;Hauptdeck;1;656;Megamorph;Megawandler;Zauber;;;22046459
+AsbisDeck2024V1;Hauptdeck;1;1131;Messenger of Peace;Friedensbote;Zauber;;;44656491
+AsbisDeck2024V1;Hauptdeck;1;1549;Miracle Dig;Wundergrube;Zauber;;;06343408
+AsbisDeck2024V1;Hauptdeck;1;335;Dark Hole;Schwarzes Loch;Zauber;;;53129443
+AsbisDeck2024V1;Hauptdeck;2;1079;Mystical Space Typhoon;Mystischer Raum-Taifun;Zauber;;;05318639
+AsbisDeck2024V1;Hauptdeck;1;1157;Nobleman of Crossout;Adliger der Auslöschung;Zauber;;;71044499
+AsbisDeck2024V1;Hauptdeck;1;1158;Nobleman of Extermination;Adliger der Vernichtung;Zauber;;;17449108
+AsbisDeck2024V1;Hauptdeck;1;1081;Painful Choice;Qual der Wahl;Zauber;;;74191942
+AsbisDeck2024V1;Hauptdeck;1;1160;Premature Burial;Voreiliges Begräbnis;Zauber;;;70828912
+AsbisDeck2024V1;Hauptdeck;1;1162;Prohibition;Verbot;Zauber;;;43711255
+AsbisDeck2024V1;Hauptdeck;1;336;Raigeki;Raigeki;Zauber;;;12580477
+AsbisDeck2024V1;Hauptdeck;1;1068;Snatch Steal;Schnappstahl;Zauber;;;45986603
+AsbisDeck2024V1;Hauptdeck;1;1024;Soul Release;Seelenerlöser;Zauber;;;05758500
+AsbisDeck2024V1;Hauptdeck;1;1042;Sword of Deep-Seated;Schwert der Tiefliegenden;Zauber;;;98495314
+AsbisDeck2024V1;Hauptdeck;1;1538;The Dark Door;Dunkle Tür;Zauber;;;30606547
+AsbisDeck2024V1;Hauptdeck;1;1023;Tribute to The Doomed;Ehrung der Verdammten;Zauber;;;79759861
+AsbisDeck2024V1;Hauptdeck;1;1449;United We Stand;Gemeinsam sind wir stark;Zauber;;;56747793
+AsbisDeck2024V1;Hauptdeck;1;1095;Call Of The Haunted;Ruf der Gejagten;Falle;;;97077563
+AsbisDeck2024V1;Hauptdeck;1;1150;Ceasefire;Waffenstillstand;Falle;;;36468556
+AsbisDeck2024V1;Hauptdeck;1;1145;DNA Surgery;DNA-Operation;Falle;;;74701381
+AsbisDeck2024V1;Hauptdeck;1;1094;Dust Tornado;Staubtornado;Falle;;;60082869
+AsbisDeck2024V1;Hauptdeck;1;1323;Gravity Bind;Schwerkraftbindung;Falle;;;85742772
+AsbisDeck2024V1;Hauptdeck;1;1154;Imperial Order;Kaiserlicher Befehl;Falle;;;61740673
+AsbisDeck2024V1;Hauptdeck;1;1321;Magic Drain;Magischer Abfluss;Falle;;;59344077
+AsbisDeck2024V1;Hauptdeck;2;1029;Magic Jammer;Magische Störung;Falle;;;77414722
+AsbisDeck2024V1;Hauptdeck;1;1056;Mirror Force;Spiegelkraft;Falle;;;44095762
+AsbisDeck2024V1;Hauptdeck;1;960;Negate Attack;Angriff vereiteln;Falle;;;14315573
+AsbisDeck2024V1;Hauptdeck;2;1030;Seven Tools of the Bandit;Sieben Werkzeuge des Banditen;Falle;;;03819470
+AsbisDeck2024V1;Hauptdeck;1;1532;Skull Lair;Totenkopfhöhle;Falle;;;06733059
+AsbisDeck2024V1;Hauptdeck;1;1028;Solemn Judgment;Feierliches Urteil;Falle;;;41420027
+AsbisDeck2024V1;Hauptdeck;2;1305;Solemn Wishes;Feierliche Wünsche;Falle;;;35346968
+AsbisDeck2024V1;Hauptdeck;1;1425;Torrential Tribute;Reißender Tribut;Falle;;;53582587
+AsbisDeck2024V1;Fusion;2;379;Blue-Eyes Ultimate Dragon;Letzter blauäugiger Drache;Monster;4500;3800;
+AsbisDeck2024V1;Fusion;2;216;B. Skull Dragon;Schw. Totenkopfdrache;Monster;3200;2500;
+AsbisDeck2024V1;Fusion;2;612;Twin-Headed Thunder Dragon;Doppelköpfiger Donnerdrache;Monster;2800;2100;54752875
+AsbisDeck2024V1;Fusion;1;1526;The Last Warrior from Another Planet;Letzter Krieger eines anderen Planeten;Monster;2350;2300;86099788
+AsbisDeck2024V1;Fusion;3;1334;Thousand-Eyes Restrict;Tausendäugiges Opfer;Monster;0;0;63519819
+AsbisDeck2024V1;Side;1;1351;Gearfried the Iron Knight;Gerfried, Eisenritter;Monster;1800;1600;00423705
+AsbisDeck2024V1;Side;1;1438;Dancing Fairy;Tanzender Elf;Monster;1700;1000;90925163
+AsbisDeck2024V1;Side;1;1123;Mystic Tomato;Mystische Tomate;Monster;1400;1100;83011277
+AsbisDeck2024V1;Side;1;1525;Maryokutai;Maryokutai;Monster;900;900;71466592
+AsbisDeck2024V1;Side;1;483;Ameba;Ameba;Monster;300;350;95174353
+AsbisDeck2024V1;Side;1;1201;Big Shield Gardna;Großes Schild Gardna;Monster;100;2600;65240384
+AsbisDeck2024V1;Side;1;1429;Card of Safe Return;Karte d. sicheren Wiederkehr;Zauber;;;57953380
+AsbisDeck2024V1;Side;1;1548;Ekibyo Drakmord;Ekibyo Drakmord;Zauber;;;69954399
+AsbisDeck2024V1;Side;1;1320;Ground Collapse;Bodeneinsturz;Zauber;;;90502999
+AsbisDeck2024V1;Side;1;1450;Mage Power;Magie-Kraft;Zauber;;;83746708
+AsbisDeck2024V1;Side;1;1213;Mystic Box;Mystische Box;Zauber;;;25774450
+AsbisDeck2024V1;Side;1;1902;Scapegoat;Sündenbock;Zauber;;;
+AsbisDeck2024V1;Side;1;1539;Spiritualism;Spiritismus;Zauber;;;15866454
+AsbisDeck2024V1;Side;1;1545;Bait Doll;Köderpuppe;Zauber;;;07165085
+AsbisDeck2025;Hauptdeck;1;798;Cyber-Tech Alligator;Cybertech-Alligator;Monster;2500;1600;48766543
+AsbisDeck2025;Hauptdeck;1;742;Barrel Dragon;Pistolendrache;Monster;2600;2200;81480460
+AsbisDeck2025;Hauptdeck;1;751;Jinzo;Jinzo;Monster;2400;1500;77585513
+AsbisDeck2025;Hauptdeck;1;1344;Goblin Attack Force;Goblin Angriffstrupp;Monster;2300;0;78658564
+AsbisDeck2025;Hauptdeck;1;1350;The Fiend Megacyber;Der Unterweltler Mega-Cyber;Monster;2200;1200;66362965
+AsbisDeck2025;Hauptdeck;1;1242;Beast of Gilfer;Bestie von Gilfer;Monster;2200;2500;50287060
+AsbisDeck2025;Hauptdeck;1;1438;Dancing Fairy;Tanzender Elf;Monster;1700;1000;90925163
+AsbisDeck2025;Hauptdeck;2;1446;Marie the Fallen One;Maria, die Gefallene;Monster;1700;1200;57579381
+AsbisDeck2025;Hauptdeck;1;796;Total Defense Shogun;Völlige-Abwehr-Shogun;Monster;1550;2500;75372290
+AsbisDeck2025;Hauptdeck;1;1441;Cure Mermaid;Heilende Nixe;Monster;1500;800;85802526
+AsbisDeck2025;Hauptdeck;1;119;Dream Clown;Traumclown;Monster;1200;900;13215230
+AsbisDeck2025;Hauptdeck;1;573;Witch of the Black Forest;Hexe vom schwarzen Wald;Monster;1100;1200;78010363
+AsbisDeck2025;Hauptdeck;1;579;Patrol Robo;Spähroboter;Monster;1100;900;76775123
+AsbisDeck2025;Hauptdeck;1;47;Sangan;Sangan;Monster;1000;600;26202165
+AsbisDeck2025;Hauptdeck;1;1049;Wall of Illusion;Wand der Illusionen;Monster;1000;1850;13945283
+AsbisDeck2025;Hauptdeck;1;88;Catapult Turtle;Katapult-Schildkröte;Monster;1000;2000;95727991
+AsbisDeck2025;Hauptdeck;1;101;Mask of Darkness;Maske der Finsternis;Monster;900;400;28933734
+AsbisDeck2025;Hauptdeck;1;198;Penguin Knight;Pinguinritter;Monster;900;800;36039163
+AsbisDeck2025;Hauptdeck;1;1106;Cyber Jar;Cyberdose;Monster;900;900;34124316
+AsbisDeck2025;Hauptdeck;1;1163;Morphing Jar #2;Verwandlungskrug #2;Monster;800;700;79106360
+AsbisDeck2025;Hauptdeck;2;561;Needle Worm;Nadelwurm;Monster;750;600;81843628
+AsbisDeck2025;Hauptdeck;2;601;Penguin Soldier;Pinguinsoldat;Monster;750;500;93920745
+AsbisDeck2025;Hauptdeck;1;419;Cyber-Stein;Cyberkrug;Monster;700;500;69015963
+AsbisDeck2025;Hauptdeck;1;590;Morphing Jar;Verwandlungskrug;Monster;700;600;33508719
+AsbisDeck2025;Hauptdeck;2;1116;Spear Cretin;Speer-Idiot;Monster;500;500;58551308
+AsbisDeck2025;Hauptdeck;1;500;Man-Eater Bug;Menschenfresserkäfer;Monster;450;600;54652250
+AsbisDeck2025;Hauptdeck;1;474;Sinister Serpent;Böse Schlange;Monster;300;250;08131171
+AsbisDeck2025;Hauptdeck;1;427;Magician of Faith;Magier des Glaubens;Monster;300;400;31560081
+AsbisDeck2025;Hauptdeck;1;1107;Banisher of the Light;Verbanner des Lichts;Monster;100;2000;61528025
+AsbisDeck2025;Hauptdeck;1;1246;Copycat;Nachäffer;Monster;0;0;26376390
+AsbisDeck2025;Hauptdeck;1;1319;Dimensionhole;Dimensionsloch;Zauber;;;22959079
+AsbisDeck2025;Hauptdeck;1;1080;Giant Trunade;Riesen-Trunade;Zauber;;;42703248
+AsbisDeck2025;Hauptdeck;1;1221;Card Destruction;Kartenzerstörung;Zauber;;;72892473
+AsbisDeck2025;Hauptdeck;2;1079;Mystical Space Typhoon;Mystischer Raum-Taifun;Zauber;;;05318639
+AsbisDeck2025;Hauptdeck;1;1027;Change of Heart;Überläufer;Zauber;;;04031928
+AsbisDeck2025;Hauptdeck;1;335;Dark Hole;Schwarzes Loch;Zauber;;;53129443
+AsbisDeck2025;Hauptdeck;1;671;Harpie's Feather Duster;Harpies Staubwedel;Zauber;;;18144506
+AsbisDeck2025;Hauptdeck;1;1061;Heavy Storm;Schwerer Sturm;Zauber;;;19613556
+AsbisDeck2025;Hauptdeck;1;313;Horn of the Unicorn;Horn des Einhorns;Zauber;;;64047146
+AsbisDeck2025;Hauptdeck;1;656;Megamorph;Megawandler;Zauber;;;22046459
+AsbisDeck2025;Hauptdeck;1;1131;Messenger of Peace;Friedensbote;Zauber;;;44656491
+AsbisDeck2025;Hauptdeck;1;1549;Miracle Dig;Wundergrube;Zauber;;;06343408
+AsbisDeck2025;Hauptdeck;1;1008;Monster Reborn;Wiedergeburt;Zauber;;;83764718
+AsbisDeck2025;Hauptdeck;1;1313;Fairy Meteor Crush;Elfenmeteoreinschlag;Zauber;;;97687912
+AsbisDeck2025;Hauptdeck;1;1157;Nobleman of Crossout;Adliger der Auslöschung;Zauber;;;71044499
+AsbisDeck2025;Hauptdeck;1;1158;Nobleman of Extermination;Adliger der Vernichtung;Zauber;;;17449108
+AsbisDeck2025;Hauptdeck;1;1081;Painful Choice;Qual der Wahl;Zauber;;;74191942
+AsbisDeck2025;Hauptdeck;1;1160;Premature Burial;Voreiliges Begräbnis;Zauber;;;70828912
+AsbisDeck2025;Hauptdeck;1;336;Raigeki;Raigeki;Zauber;;;12580477
+AsbisDeck2025;Hauptdeck;1;1902;Scapegoat;Sündenbock;Zauber;;;
+AsbisDeck2025;Hauptdeck;1;1068;Snatch Steal;Schnappstahl;Zauber;;;45986603
+AsbisDeck2025;Hauptdeck;1;1024;Soul Release;Seelenerlöser;Zauber;;;05758500
+AsbisDeck2025;Hauptdeck;1;1042;Sword of Deep-Seated;Schwert der Tiefliegenden;Zauber;;;98495314
+AsbisDeck2025;Hauptdeck;1;1538;The Dark Door;Dunkle Tür;Zauber;;;30606547
+AsbisDeck2025;Hauptdeck;1;1023;Tribute to The Doomed;Ehrung der Verdammten;Zauber;;;79759861
+AsbisDeck2025;Hauptdeck;1;1449;United We Stand;Gemeinsam sind wir stark;Zauber;;;56747793
+AsbisDeck2025;Hauptdeck;1;1095;Call Of The Haunted;Ruf der Gejagten;Falle;;;97077563
+AsbisDeck2025;Hauptdeck;1;1150;Ceasefire;Waffenstillstand;Falle;;;36468556
+AsbisDeck2025;Hauptdeck;1;1094;Dust Tornado;Staubtornado;Falle;;;60082869
+AsbisDeck2025;Hauptdeck;1;1424;Fairy Box;Elfenbox;Falle;;;21598948
+AsbisDeck2025;Hauptdeck;1;1323;Gravity Bind;Schwerkraftbindung;Falle;;;85742772
+AsbisDeck2025;Hauptdeck;1;1154;Imperial Order;Kaiserlicher Befehl;Falle;;;61740673
+AsbisDeck2025;Hauptdeck;1;1321;Magic Drain;Magischer Abfluss;Falle;;;59344077
+AsbisDeck2025;Hauptdeck;2;1029;Magic Jammer;Magische Störung;Falle;;;77414722
+AsbisDeck2025;Hauptdeck;1;1038;Magic Thorn;Magischer Dorn;Falle;;;53119267
+AsbisDeck2025;Hauptdeck;1;1056;Mirror Force;Spiegelkraft;Falle;;;44095762
+AsbisDeck2025;Hauptdeck;1;960;Negate Attack;Angriff vereiteln;Falle;;;14315573
+AsbisDeck2025;Hauptdeck;2;1030;Seven Tools of the Bandit;Sieben Werkzeuge des Banditen;Falle;;;03819470
+AsbisDeck2025;Hauptdeck;1;1532;Skull Lair;Totenkopfhöhle;Falle;;;06733059
+AsbisDeck2025;Hauptdeck;1;1028;Solemn Judgment;Feierliches Urteil;Falle;;;41420027
+AsbisDeck2025;Hauptdeck;2;1305;Solemn Wishes;Feierliche Wünsche;Falle;;;35346968
+AsbisDeck2025;Hauptdeck;1;1425;Torrential Tribute;Reißender Tribut;Falle;;;53582587
+AsbisDeck2025;Fusion;2;379;Blue-Eyes Ultimate Dragon;Letzter blauäugiger Drache;Monster;4500;3800;
+AsbisDeck2025;Fusion;2;216;B. Skull Dragon;Schw. Totenkopfdrache;Monster;3200;2500;
+AsbisDeck2025;Fusion;2;612;Twin-Headed Thunder Dragon;Doppelköpfiger Donnerdrache;Monster;2800;2100;54752875
+AsbisDeck2025;Fusion;1;1526;The Last Warrior from Another Planet;Letzter Krieger eines anderen Planeten;Monster;2350;2300;86099788
+AsbisDeck2025;Fusion;3;1334;Thousand-Eyes Restrict;Tausendäugiges Opfer;Monster;0;0;63519819
+AsbisDeck2025;Side;1;1351;Gearfried the Iron Knight;Gerfried, Eisenritter;Monster;1800;1600;00423705
+AsbisDeck2025;Side;1;1123;Mystic Tomato;Mystische Tomate;Monster;1400;1100;83011277
+AsbisDeck2025;Side;1;1525;Maryokutai;Maryokutai;Monster;900;900;71466592
+AsbisDeck2025;Side;1;1201;Big Shield Gardna;Großes Schild Gardna;Monster;100;2600;65240384
+AsbisDeck2025;Side;1;1545;Bait Doll;Köderpuppe;Zauber;;;07165085
+AsbisDeck2025;Side;1;1539;Spiritualism;Spiritismus;Zauber;;;15866454
+AsbisDeck2025;Side;1;1429;Card of Safe Return;Karte d. sicheren Wiederkehr;Zauber;;;57953380
+AsbisDeck2025;Side;1;1548;Ekibyo Drakmord;Ekibyo Drakmord;Zauber;;;69954399
+AsbisDeck2025;Side;1;1320;Ground Collapse;Bodeneinsturz;Zauber;;;90502999
+AsbisDeck2025;Side;1;1450;Mage Power;Magie-Kraft;Zauber;;;83746708
+AsbisDeck2025;Side;1;1162;Prohibition;Verbot;Zauber;;;43711255
+AsbisDeck2025;Side;1;1022;Anti Raigeki;Anti-Raigeki;Falle;;;42364257
+AsbisDeck2025;Side;1;1062;Gryphon Wing;Greifflügel;Falle;;;55608151
+AsbisDeckINTENSO2016;Hauptdeck;1;19;Left Arm of the Forbidden One;Linker Arm der Verbotenen;Monster;200;300;07902349
+AsbisDeckINTENSO2016;Hauptdeck;1;16;Right Leg of the Forbidden One;Rechtes Bein der Verbotenen;Monster;200;300;08124921
+AsbisDeckINTENSO2016;Hauptdeck;1;17;Left Leg of the Forbidden One;Linkes Bein der Verbotenen;Monster;200;300;44519536
+AsbisDeckINTENSO2016;Hauptdeck;1;18;Right Arm of the Forbidden One;Rechter Arm der Verbotenen;Monster;200;300;70903634
+AsbisDeckINTENSO2016;Hauptdeck;1;742;Barrel Dragon;Pistolendrache;Monster;2600;2200;81480460
+AsbisDeckINTENSO2016;Hauptdeck;1;751;Jinzo;Jinzo;Monster;2400;1500;77585513
+AsbisDeckINTENSO2016;Hauptdeck;1;1350;The Fiend Megacyber;Der Unterweltler Mega-Cyber;Monster;2200;1200;66362965
+AsbisDeckINTENSO2016;Hauptdeck;1;1254;Slate Warrior;Schieferkrieger;Monster;1900;400;78636495
+AsbisDeckINTENSO2016;Hauptdeck;1;1446;Marie the Fallen One;Maria, die Gefallene;Monster;1700;1200;57579381
+AsbisDeckINTENSO2016;Hauptdeck;1;573;Witch of the Black Forest;Hexe vom schwarzen Wald;Monster;1100;1200;78010363
+AsbisDeckINTENSO2016;Hauptdeck;1;20;Exodia the Forbidden One;Exodia, die Verbotene;Monster;1000;1000;33396948
+AsbisDeckINTENSO2016;Hauptdeck;1;1049;Wall of Illusion;Wand der Illusionen;Monster;1000;1850;13945283
+AsbisDeckINTENSO2016;Hauptdeck;1;101;Mask of Darkness;Maske der Finsternis;Monster;900;400;28933734
+AsbisDeckINTENSO2016;Hauptdeck;1;1106;Cyber Jar;Cyberdose;Monster;900;900;34124316
+AsbisDeckINTENSO2016;Hauptdeck;1;601;Penguin Soldier;Pinguinsoldat;Monster;750;500;93920745
+AsbisDeckINTENSO2016;Hauptdeck;1;561;Needle Worm;Nadelwurm;Monster;750;600;81843628
+AsbisDeckINTENSO2016;Hauptdeck;1;590;Morphing Jar;Verwandlungskrug;Monster;700;600;33508719
+AsbisDeckINTENSO2016;Hauptdeck;2;1116;Spear Cretin;Speer-Idiot;Monster;500;500;58551308
+AsbisDeckINTENSO2016;Hauptdeck;1;427;Magician of Faith;Magier des Glaubens;Monster;300;400;31560081
+AsbisDeckINTENSO2016;Hauptdeck;1;474;Sinister Serpent;Böse Schlange;Monster;300;250;08131171
+AsbisDeckINTENSO2016;Hauptdeck;1;1201;Big Shield Gardna;Großes Schild Gardna;Monster;100;2600;65240384
+AsbisDeckINTENSO2016;Hauptdeck;1;968;Graceful Charity;Anmutige Barmherzigkeit;Zauber;;;79571449
+AsbisDeckINTENSO2016;Hauptdeck;1;1221;Card Destruction;Kartenzerstörung;Zauber;;;72892473
+AsbisDeckINTENSO2016;Hauptdeck;1;1008;Monster Reborn;Wiedergeburt;Zauber;;;83764718
+AsbisDeckINTENSO2016;Hauptdeck;1;335;Dark Hole;Schwarzes Loch;Zauber;;;53129443
+AsbisDeckINTENSO2016;Hauptdeck;1;1071;Delinquent Duo;Verbrecher-Duo;Zauber;;;44763025
+AsbisDeckINTENSO2016;Hauptdeck;1;1205;Exchange;Austausch;Zauber;;;05556668
+AsbisDeckINTENSO2016;Hauptdeck;1;1313;Fairy Meteor Crush;Elfenmeteoreinschlag;Zauber;;;97687912
+AsbisDeckINTENSO2016;Hauptdeck;1;671;Harpie's Feather Duster;Harpies Staubwedel;Zauber;;;18144506
+AsbisDeckINTENSO2016;Hauptdeck;1;1450;Mage Power;Magie-Kraft;Zauber;;;83746708
+AsbisDeckINTENSO2016;Hauptdeck;1;1419;Mask of the Accursed;Maske der Verfluchten;Zauber;;;56948373
+AsbisDeckINTENSO2016;Hauptdeck;1;1063;Gravekeeper's Servant;Grabwächters Diener;Zauber;;;16762927
+AsbisDeckINTENSO2016;Hauptdeck;1;1130;Mystic Plasma Zone;Mystische Plasma-Zone;Zauber;;;18161786
+AsbisDeckINTENSO2016;Hauptdeck;1;1079;Mystical Space Typhoon;Mystischer Raum-Taifun;Zauber;;;05318639
+AsbisDeckINTENSO2016;Hauptdeck;1;1081;Painful Choice;Qual der Wahl;Zauber;;;74191942
+AsbisDeckINTENSO2016;Hauptdeck;1;336;Raigeki;Raigeki;Zauber;;;12580477
+AsbisDeckINTENSO2016;Hauptdeck;1;1902;Scapegoat;Sündenbock;Zauber;;;
+AsbisDeckINTENSO2016;Hauptdeck;1;1068;Snatch Steal;Schnappstahl;Zauber;;;45986603
+AsbisDeckINTENSO2016;Hauptdeck;1;1024;Soul Release;Seelenerlöser;Zauber;;;05758500
+AsbisDeckINTENSO2016;Hauptdeck;1;347;Swords of Revealing Light;Verräterische Schwerter;Zauber;;;72302403
+AsbisDeckINTENSO2016;Hauptdeck;1;1538;The Dark Door;Dunkle Tür;Zauber;;;30606547
+AsbisDeckINTENSO2016;Hauptdeck;1;1023;Tribute to The Doomed;Ehrung der Verdammten;Zauber;;;79759861
+AsbisDeckINTENSO2016;Hauptdeck;1;1147;Backup Soldier;Ersatzsoldat;Falle;;;36280194
+AsbisDeckINTENSO2016;Hauptdeck;1;1095;Call Of The Haunted;Ruf der Gejagten;Falle;;;97077563
+AsbisDeckINTENSO2016;Hauptdeck;1;1150;Ceasefire;Waffenstillstand;Falle;;;36468556
+AsbisDeckINTENSO2016;Hauptdeck;1;1323;Gravity Bind;Schwerkraftbindung;Falle;;;85742772
+AsbisDeckINTENSO2016;Hauptdeck;1;1154;Imperial Order;Kaiserlicher Befehl;Falle;;;61740673
+AsbisDeckINTENSO2016;Hauptdeck;1;1214;Magic Cylinder;Magischer Zylinder;Falle;;;62279055
+AsbisDeckINTENSO2016;Hauptdeck;2;1029;Magic Jammer;Magische Störung;Falle;;;77414722
+AsbisDeckINTENSO2016;Hauptdeck;1;1301;Michizure;Michizure;Falle;;;37580756
+AsbisDeckINTENSO2016;Hauptdeck;1;1056;Mirror Force;Spiegelkraft;Falle;;;44095762
+AsbisDeckINTENSO2016;Hauptdeck;1;960;Negate Attack;Angriff vereiteln;Falle;;;14315573
+AsbisDeckINTENSO2016;Hauptdeck;1;1045;Robbin' Goblin;Raubender Goblin;Falle;;;88279736
+AsbisDeckINTENSO2016;Hauptdeck;2;1030;Seven Tools of the Bandit;Sieben Werkzeuge des Banditen;Falle;;;03819470
+AsbisDeckINTENSO2016;Hauptdeck;2;1305;Solemn Wishes;Feierliche Wünsche;Falle;;;35346968
+AsbisDeckINTENSO2016;Hauptdeck;1;1425;Torrential Tribute;Reißender Tribut;Falle;;;53582587
+CarlDeck2026;Hauptdeck;2;742;Barrel Dragon;Pistolendrache;Monster;2600;2200;81480460
+CarlDeck2026;Hauptdeck;1;751;Jinzo;Jinzo;Monster;2400;1500;77585513
+CarlDeck2026;Hauptdeck;1;1511;Kycoo the Ghost Destroyer;Kycoo, Geistzerstörer;Monster;1800;700;88240808
+CarlDeck2026;Hauptdeck;3;1446;Marie the Fallen One;Maria, die Gefallene;Monster;1700;1200;57579381
+CarlDeck2026;Hauptdeck;2;1441;Cure Mermaid;Heilende Nixe;Monster;1500;800;85802526
+CarlDeck2026;Hauptdeck;2;1432;Amazon Archer;Bogenschießende Amazone;Monster;1400;1000;91869203
+CarlDeck2026;Hauptdeck;2;735;Blast Sphere;Sprengbereich;Monster;1400;1400;26302522
+CarlDeck2026;Hauptdeck;3;1434;Fire Princess;Feuerprinzessin;Monster;1300;1500;64752646
+CarlDeck2026;Hauptdeck;1;255;Dimensional Warrior;Dimensionaler Krieger;Monster;1200;1000;37043180
+CarlDeck2026;Hauptdeck;1;573;Witch of the Black Forest;Hexe vom schwarzen Wald;Monster;1100;1200;78010363
+CarlDeck2026;Hauptdeck;1;1336;Hayabusa Knight;Hayabusa-Ritter;Monster;1000;700;21015833
+CarlDeck2026;Hauptdeck;3;1115;Nimble Momonga;Flinker Momonga;Monster;1000;100;22567609
+CarlDeck2026;Hauptdeck;1;47;Sangan;Sangan;Monster;1000;600;26202165
+CarlDeck2026;Hauptdeck;1;1436;Fire Sorcerer;Feuerzauberer;Monster;1000;1500;27132350
+CarlDeck2026;Hauptdeck;1;1243;Ancient Lamp;Antike Lampe;Monster;900;1400;54912977
+CarlDeck2026;Hauptdeck;2;101;Mask of Darkness;Maske der Finsternis;Monster;900;400;28933734
+CarlDeck2026;Hauptdeck;2;1163;Morphing Jar #2;Verwandlungskrug #2;Monster;800;700;79106360
+CarlDeck2026;Hauptdeck;2;561;Needle Worm;Nadelwurm;Monster;750;600;81843628
+CarlDeck2026;Hauptdeck;2;590;Morphing Jar;Verwandlungskrug;Monster;700;600;33508719
+CarlDeck2026;Hauptdeck;1;421;Jinzo #7;Jinzo #7;Monster;500;400;32809211
+CarlDeck2026;Hauptdeck;1;500;Man-Eater Bug;Menschenfresserkäfer;Monster;450;600;54652250
+CarlDeck2026;Hauptdeck;1;57;Kuriboh;Kuriboh;Monster;300;200;40640057
+CarlDeck2026;Hauptdeck;2;427;Magician of Faith;Magier des Glaubens;Monster;300;400;31560081
+CarlDeck2026;Hauptdeck;2;1107;Banisher of the Light;Verbanner des Lichts;Monster;100;2000;61528025
+CarlDeck2026;Hauptdeck;1;1157;Nobleman of Crossout;Adliger der Auslöschung;Zauber;;;71044499
+CarlDeck2026;Hauptdeck;1;1419;Mask of the Accursed;Maske der Verfluchten;Zauber;;;56948373
+CarlDeck2026;Hauptdeck;1;671;Harpie's Feather Duster;Harpies Staubwedel;Zauber;;;18144506
+CarlDeck2026;Hauptdeck;1;1221;Card Destruction;Kartenzerstörung;Zauber;;;72892473
+CarlDeck2026;Hauptdeck;2;1011;Gravedigger Ghoul;Leichenfledderer;Zauber;;;82542267
+CarlDeck2026;Hauptdeck;1;335;Dark Hole;Schwarzes Loch;Zauber;;;53129443
+CarlDeck2026;Hauptdeck;1;1024;Soul Release;Seelenerlöser;Zauber;;;05758500
+CarlDeck2026;Hauptdeck;1;347;Swords of Revealing Light;Verräterische Schwerter;Zauber;;;72302403
+CarlDeck2026;Hauptdeck;1;1078;Chain Energy;Kettenenergie;Zauber;;;79323590
+CarlDeck2026;Hauptdeck;1;1010;Pot of Greed;Topf der Gier;Zauber;;;55144522
+CarlDeck2026;Hauptdeck;1;1063;Gravekeeper's Servant;Grabwächters Diener;Zauber;;;16762927
+CarlDeck2026;Hauptdeck;1;313;Horn of the Unicorn;Horn des Einhorns;Zauber;;;64047146
+CarlDeck2026;Hauptdeck;1;1450;Mage Power;Magie-Kraft;Zauber;;;83746708
+CarlDeck2026;Hauptdeck;1;1001;Fissure;Spalt;Zauber;;;66788016
+CarlDeck2026;Hauptdeck;1;336;Raigeki;Raigeki;Zauber;;;12580477
+CarlDeck2026;Hauptdeck;2;1079;Mystical Space Typhoon;Mystischer Raum-Taifun;Zauber;;;05318639
+CarlDeck2026;Hauptdeck;1;1008;Monster Reborn;Wiedergeburt;Zauber;;;83764718
+CarlDeck2026;Hauptdeck;1;968;Graceful Charity;Anmutige Barmherzigkeit;Zauber;;;79571449
+CarlDeck2026;Hauptdeck;1;1311;Burning Land;Brennendes Land;Zauber;;;24294108
+CarlDeck2026;Hauptdeck;2;1533;Graverobber's Retribution;Grabräubers Strafe;Falle;;;33737664
+CarlDeck2026;Hauptdeck;2;960;Negate Attack;Angriff vereiteln;Falle;;;14315573
+CarlDeck2026;Hauptdeck;1;1214;Magic Cylinder;Magischer Zylinder;Falle;;;62279055
+CarlDeck2026;Hauptdeck;2;1305;Solemn Wishes;Feierliche Wünsche;Falle;;;35346968
+CarlDeck2026;Hauptdeck;1;1180;Anti-Spell Fragrance;Antimagischer Duft;Falle;;;58921041
+CarlDeck2026;Hauptdeck;1;1029;Magic Jammer;Magische Störung;Falle;;;77414722
+CarlDeck2026;Hauptdeck;1;1302;Minor Goblin Official;Geringerer Goblin-Beamter;Falle;;;01918087
+CarlDeck2026;Hauptdeck;1;1092;Gift of The Mystical Elf;Gabe der Mystischen Elfe;Falle;;;98299011
+CarlDeck2026;Hauptdeck;1;1056;Mirror Force;Spiegelkraft;Falle;;;44095762
+CarlDeck2026;Hauptdeck;1;1532;Skull Lair;Totenkopfhöhle;Falle;;;06733059
+CarlDeck2026;Hauptdeck;1;939;Ring of Destruction;Glocke der Zerstörung;Falle;;;83555666
+CarlDeck2026;Hauptdeck;2;1323;Gravity Bind;Schwerkraftbindung;Falle;;;85742772
+CarlDeck2026;Hauptdeck;1;1150;Ceasefire;Waffenstillstand;Falle;;;36468556
+CarlDeck2026;Hauptdeck;1;1098;Enchanted Javelin;Verzauberter Speer;Falle;;;96355986
+CarlDeck2026;Hauptdeck;1;1017;Ultimate Offering;Letztes Angebot;Falle;;;80604091
+CarlDeck2026;Fusion;2;379;Blue-Eyes Ultimate Dragon;Letzter blauäugiger Drache;Monster;4500;3800;
+CarlDeck2026;Fusion;2;216;B. Skull Dragon;Schw. Totenkopfdrache;Monster;3200;2500;
+CarlDeck2026;Fusion;2;1334;Thousand-Eyes Restrict;Tausendäugiges Opfer;Monster;0;0;63519819
+CarlDeck2026;Side;1;1438;Dancing Fairy;Tanzender Elf;Monster;1700;1000;90925163
+CarlDeck2026;Side;1;1435;Lady Assailant of Flames;Flammenangreiferin;Monster;1500;1000;90147755
+CarlDeck2026;Side;1;416;Blast Juggler;Sprenggaukler;Monster;800;900;70138455
+CarlDeck2026;Side;1;561;Needle Worm;Nadelwurm;Monster;750;600;81843628
+CarlDeck2026;Side;1;762;Parasite Paracide;Parasiten-Parazid;Monster;500;300;27911549
+CarlDeck2026;Side;1;1337;Bombardment Beetle;Bombardierkäfer;Monster;400;900;57409948
+CarlDeck2026;Side;1;731;Jigen Bakudan;Jigen Bakudan;Monster;200;1000;90020065
+CarlDeck2026;Side;1;729;Dark-Eyes Illusionist;Dunkeläugiger Zauberer;Monster;0;1400;38247752
+CarlDeck2026;Side;1;1038;Magic Thorn;Magischer Dorn;Falle;;;53119267
+CarlDeck2026;Side;1;960;Negate Attack;Angriff vereiteln;Falle;;;14315573
+CarlDeck2026;Side;1;1152;Respect Play;Ritterliches Spiel;Falle;;;08951260
+CarlDeck2026;Side;1;1537;The Emperor's Holiday;Kaiser-Feiertag;Falle;;;68400115
+Cyber-Stein;Hauptdeck;1;751;Jinzo;Jinzo;Monster;2400;1500;77585513
+Cyber-Stein;Hauptdeck;1;1344;Goblin Attack Force;Goblin Angriffstrupp;Monster;2300;0;78658564
+Cyber-Stein;Hauptdeck;1;1350;The Fiend Megacyber;Der Unterweltler Mega-Cyber;Monster;2200;1200;66362965
+Cyber-Stein;Hauptdeck;1;1254;Slate Warrior;Schieferkrieger;Monster;1900;400;78636495
+Cyber-Stein;Hauptdeck;1;796;Total Defense Shogun;Völlige-Abwehr-Shogun;Monster;1550;2500;75372290
+Cyber-Stein;Hauptdeck;1;573;Witch of the Black Forest;Hexe vom schwarzen Wald;Monster;1100;1200;78010363
+Cyber-Stein;Hauptdeck;1;47;Sangan;Sangan;Monster;1000;600;26202165
+Cyber-Stein;Hauptdeck;2;1115;Nimble Momonga;Flinker Momonga;Monster;1000;100;22567609
+Cyber-Stein;Hauptdeck;2;419;Cyber-Stein;Cyberkrug;Monster;700;500;69015963
+Cyber-Stein;Hauptdeck;2;1116;Spear Cretin;Speer-Idiot;Monster;500;500;58551308
+Cyber-Stein;Hauptdeck;1;500;Man-Eater Bug;Menschenfresserkäfer;Monster;450;600;54652250
+Cyber-Stein;Hauptdeck;1;1170;Kiseitai;Kiseitai;Monster;300;800;04266839
+Cyber-Stein;Hauptdeck;1;341;Dian Keto the Cure Master;Dian Keto, Meisterheiler;Zauber;;;
+Cyber-Stein;Hauptdeck;1;1313;Fairy Meteor Crush;Elfenmeteoreinschlag;Zauber;;;97687912
+Cyber-Stein;Hauptdeck;1;1080;Giant Trunade;Riesen-Trunade;Zauber;;;42703248
+Cyber-Stein;Hauptdeck;1;968;Graceful Charity;Anmutige Barmherzigkeit;Zauber;;;79571449
+Cyber-Stein;Hauptdeck;1;1221;Card Destruction;Kartenzerstörung;Zauber;;;72892473
+Cyber-Stein;Hauptdeck;1;671;Harpie's Feather Duster;Harpies Staubwedel;Zauber;;;18144506
+Cyber-Stein;Hauptdeck;1;1027;Change of Heart;Überläufer;Zauber;;;04031928
+Cyber-Stein;Hauptdeck;1;1011;Gravedigger Ghoul;Leichenfledderer;Zauber;;;82542267
+Cyber-Stein;Hauptdeck;1;1205;Exchange;Austausch;Zauber;;;05556668
+Cyber-Stein;Hauptdeck;1;313;Horn of the Unicorn;Horn des Einhorns;Zauber;;;64047146
+Cyber-Stein;Hauptdeck;1;1008;Monster Reborn;Wiedergeburt;Zauber;;;83764718
+Cyber-Stein;Hauptdeck;2;1079;Mystical Space Typhoon;Mystischer Raum-Taifun;Zauber;;;05318639
+Cyber-Stein;Hauptdeck;1;336;Raigeki;Raigeki;Zauber;;;12580477
+Cyber-Stein;Hauptdeck;1;1902;Scapegoat;Sündenbock;Zauber;;;
+Cyber-Stein;Hauptdeck;1;1068;Snatch Steal;Schnappstahl;Zauber;;;45986603
+Cyber-Stein;Hauptdeck;1;1449;United We Stand;Gemeinsam sind wir stark;Zauber;;;56747793
+Cyber-Stein;Hauptdeck;1;1095;Call Of The Haunted;Ruf der Gejagten;Falle;;;97077563
+Cyber-Stein;Hauptdeck;1;1094;Dust Tornado;Staubtornado;Falle;;;60082869
+Cyber-Stein;Hauptdeck;1;1214;Magic Cylinder;Magischer Zylinder;Falle;;;62279055
+Cyber-Stein;Hauptdeck;3;1029;Magic Jammer;Magische Störung;Falle;;;77414722
+Cyber-Stein;Hauptdeck;1;1056;Mirror Force;Spiegelkraft;Falle;;;44095762
+Cyber-Stein;Hauptdeck;1;960;Negate Attack;Angriff vereiteln;Falle;;;14315573
+Cyber-Stein;Hauptdeck;1;1140;Numinous Healer;Göttlicher Heiler;Falle;;;02130625
+Cyber-Stein;Hauptdeck;3;1030;Seven Tools of the Bandit;Sieben Werkzeuge des Banditen;Falle;;;03819470
+Cyber-Stein;Hauptdeck;2;1305;Solemn Wishes;Feierliche Wünsche;Falle;;;35346968
+Cyber-Stein;Hauptdeck;1;1425;Torrential Tribute;Reißender Tribut;Falle;;;53582587
+Cyber-Stein;Hauptdeck;1;1002;Trap Hole;Fallgrube;Falle;;;04206964
+Cyber-Stein;Fusion;2;379;Blue-Eyes Ultimate Dragon;Letzter blauäugiger Drache;Monster;4500;3800;
+Cyber-Stein;Fusion;2;1334;Thousand-Eyes Restrict;Tausendäugiges Opfer;Monster;0;0;63519819
+Exodia_Best;Hauptdeck;1;16;Right Leg of the Forbidden One;Rechtes Bein der Verbotenen;Monster;200;300;08124921
+Exodia_Best;Hauptdeck;1;17;Left Leg of the Forbidden One;Linkes Bein der Verbotenen;Monster;200;300;44519536
+Exodia_Best;Hauptdeck;1;18;Right Arm of the Forbidden One;Rechter Arm der Verbotenen;Monster;200;300;70903634
+Exodia_Best;Hauptdeck;1;19;Left Arm of the Forbidden One;Linker Arm der Verbotenen;Monster;200;300;07902349
+Exodia_Best;Hauptdeck;1;573;Witch of the Black Forest;Hexe vom schwarzen Wald;Monster;1100;1200;78010363
+Exodia_Best;Hauptdeck;1;20;Exodia the Forbidden One;Exodia, die Verbotene;Monster;1000;1000;33396948
+Exodia_Best;Hauptdeck;1;47;Sangan;Sangan;Monster;1000;600;26202165
+Exodia_Best;Hauptdeck;1;1106;Cyber Jar;Cyberdose;Monster;900;900;34124316
+Exodia_Best;Hauptdeck;2;1163;Morphing Jar #2;Verwandlungskrug #2;Monster;800;700;79106360
+Exodia_Best;Hauptdeck;2;601;Penguin Soldier;Pinguinsoldat;Monster;750;500;93920745
+Exodia_Best;Hauptdeck;2;590;Morphing Jar;Verwandlungskrug;Monster;700;600;33508719
+Exodia_Best;Hauptdeck;2;419;Cyber-Stein;Cyberkrug;Monster;700;500;69015963
+Exodia_Best;Hauptdeck;1;474;Sinister Serpent;Böse Schlange;Monster;300;250;08131171
+Exodia_Best;Hauptdeck;3;1044;The Unhappy Maiden;Unglückliche Jungfrau;Monster;0;100;51275027
+Exodia_Best;Hauptdeck;1;1246;Copycat;Nachäffer;Monster;0;0;26376390
+Exodia_Best;Hauptdeck;1;1065;Upstart Goblin;Emporkömmling Goblin;Zauber;;;70368879
+Exodia_Best;Hauptdeck;1;1160;Premature Burial;Voreiliges Begräbnis;Zauber;;;70828912
+Exodia_Best;Hauptdeck;1;1008;Monster Reborn;Wiedergeburt;Zauber;;;83764718
+Exodia_Best;Hauptdeck;1;1221;Card Destruction;Kartenzerstörung;Zauber;;;72892473
+Exodia_Best;Hauptdeck;1;1081;Painful Choice;Qual der Wahl;Zauber;;;74191942
+Exodia_Best;Hauptdeck;1;1010;Pot of Greed;Topf der Gier;Zauber;;;55144522
+Exodia_Best;Hauptdeck;1;1022;Anti Raigeki;Anti-Raigeki;Falle;;;42364257
+Exodia_Best;Hauptdeck;3;1147;Backup Soldier;Ersatzsoldat;Falle;;;36280194
+Exodia_Best;Hauptdeck;2;1323;Gravity Bind;Schwerkraftbindung;Falle;;;85742772
+Exodia_Best;Hauptdeck;1;1062;Gryphon Wing;Greifflügel;Falle;;;55608151
+Exodia_Best;Hauptdeck;1;1154;Imperial Order;Kaiserlicher Befehl;Falle;;;61740673
+Exodia_Best;Hauptdeck;2;1447;Jar of Greed;Krug der Gier;Falle;;;83968380
+Exodia_Best;Hauptdeck;1;1214;Magic Cylinder;Magischer Zylinder;Falle;;;62279055
+Exodia_Best;Hauptdeck;2;1321;Magic Drain;Magischer Abfluss;Falle;;;59344077
+Exodia_Best;Hauptdeck;2;1029;Magic Jammer;Magische Störung;Falle;;;77414722
+Exodia_Best;Hauptdeck;1;1056;Mirror Force;Spiegelkraft;Falle;;;44095762
+Exodia_Best;Hauptdeck;2;960;Negate Attack;Angriff vereiteln;Falle;;;14315573
+Exodia_Best;Hauptdeck;1;939;Ring of Destruction;Glocke der Zerstörung;Falle;;;83555666
+Exodia_Best;Hauptdeck;3;1030;Seven Tools of the Bandit;Sieben Werkzeuge des Banditen;Falle;;;03819470
+Exodia_Best;Hauptdeck;2;1305;Solemn Wishes;Feierliche Wünsche;Falle;;;35346968
+Exodia_Best;Hauptdeck;1;1425;Torrential Tribute;Reißender Tribut;Falle;;;53582587
+Exodia_Best;Hauptdeck;1;1177;Windstorm of Etaqua;Windsturm von Etaqua;Falle;;;59744639
+Exodia_Best;Fusion;2;379;Blue-Eyes Ultimate Dragon;Letzter blauäugiger Drache;Monster;4500;3800;
+Exodia_Best;Fusion;2;1526;The Last Warrior from Another Planet;Letzter Krieger eines anderen Planeten;Monster;2350;2300;86099788
+Exodia_Best;Fusion;3;1334;Thousand-Eyes Restrict;Tausendäugiges Opfer;Monster;0;0;63519819
+FINAL-Exdodia;Hauptdeck;1;17;Left Leg of the Forbidden One;Linkes Bein der Verbotenen;Monster;200;300;44519536
+FINAL-Exdodia;Hauptdeck;1;18;Right Arm of the Forbidden One;Rechter Arm der Verbotenen;Monster;200;300;70903634
+FINAL-Exdodia;Hauptdeck;1;19;Left Arm of the Forbidden One;Linker Arm der Verbotenen;Monster;200;300;07902349
+FINAL-Exdodia;Hauptdeck;1;16;Right Leg of the Forbidden One;Rechtes Bein der Verbotenen;Monster;200;300;08124921
+FINAL-Exdodia;Hauptdeck;1;573;Witch of the Black Forest;Hexe vom schwarzen Wald;Monster;1100;1200;78010363
+FINAL-Exdodia;Hauptdeck;1;47;Sangan;Sangan;Monster;1000;600;26202165
+FINAL-Exdodia;Hauptdeck;2;1115;Nimble Momonga;Flinker Momonga;Monster;1000;100;22567609
+FINAL-Exdodia;Hauptdeck;1;20;Exodia the Forbidden One;Exodia, die Verbotene;Monster;1000;1000;33396948
+FINAL-Exdodia;Hauptdeck;3;1307;Bubonic Vermin;Beulenungeziefer;Monster;900;600;06104968
+FINAL-Exdodia;Hauptdeck;1;601;Penguin Soldier;Pinguinsoldat;Monster;750;500;93920745
+FINAL-Exdodia;Hauptdeck;2;561;Needle Worm;Nadelwurm;Monster;750;600;81843628
+FINAL-Exdodia;Hauptdeck;3;1116;Spear Cretin;Speer-Idiot;Monster;500;500;58551308
+FINAL-Exdodia;Hauptdeck;3;500;Man-Eater Bug;Menschenfresserkäfer;Monster;450;600;54652250
+FINAL-Exdodia;Hauptdeck;1;57;Kuriboh;Kuriboh;Monster;300;200;40640057
+FINAL-Exdodia;Hauptdeck;2;1044;The Unhappy Maiden;Unglückliche Jungfrau;Monster;0;100;51275027
+FINAL-Exdodia;Hauptdeck;1;1081;Painful Choice;Qual der Wahl;Zauber;;;74191942
+FINAL-Exdodia;Hauptdeck;2;1080;Giant Trunade;Riesen-Trunade;Zauber;;;42703248
+FINAL-Exdodia;Hauptdeck;1;968;Graceful Charity;Anmutige Barmherzigkeit;Zauber;;;79571449
+FINAL-Exdodia;Hauptdeck;1;671;Harpie's Feather Duster;Harpies Staubwedel;Zauber;;;18144506
+FINAL-Exdodia;Hauptdeck;1;335;Dark Hole;Schwarzes Loch;Zauber;;;53129443
+FINAL-Exdodia;Hauptdeck;1;1061;Heavy Storm;Schwerer Sturm;Zauber;;;19613556
+FINAL-Exdodia;Hauptdeck;2;1230;Nightmare's Steelcage;Albtraum-Stahlkäfig;Zauber;;;58775978
+FINAL-Exdodia;Hauptdeck;2;1001;Fissure;Spalt;Zauber;;;66788016
+FINAL-Exdodia;Hauptdeck;1;336;Raigeki;Raigeki;Zauber;;;12580477
+FINAL-Exdodia;Hauptdeck;1;1902;Scapegoat;Sündenbock;Zauber;;;
+FINAL-Exdodia;Hauptdeck;1;1543;"Spirit Message ""A""";Geisternachricht „A“;Zauber;;;94772232
+FINAL-Exdodia;Hauptdeck;1;1541;"Spirit Message ""I""";Geisternachricht „I“;Zauber;;;31893528
+FINAL-Exdodia;Hauptdeck;1;1544;"Spirit Message ""L""";Geisternachricht „L“;Zauber;;;30170981
+FINAL-Exdodia;Hauptdeck;1;1542;"Spirit Message ""N""";Geisternachricht „N“;Zauber;;;67287533
+FINAL-Exdodia;Hauptdeck;1;347;Swords of Revealing Light;Verräterische Schwerter;Zauber;;;72302403
+FINAL-Exdodia;Hauptdeck;2;1147;Backup Soldier;Ersatzsoldat;Falle;;;36280194
+FINAL-Exdodia;Hauptdeck;1;1528;Destiny Board;Schicksalstafel;Falle;;;94212438
+FINAL-Exdodia;Hauptdeck;1;1323;Gravity Bind;Schwerkraftbindung;Falle;;;85742772
+FINAL-Exdodia;Hauptdeck;1;1214;Magic Cylinder;Magischer Zylinder;Falle;;;62279055
+FINAL-Exdodia;Hauptdeck;3;1029;Magic Jammer;Magische Störung;Falle;;;77414722
+FINAL-Exdodia;Hauptdeck;1;1056;Mirror Force;Spiegelkraft;Falle;;;44095762
+FINAL-Exdodia;Hauptdeck;3;960;Negate Attack;Angriff vereiteln;Falle;;;14315573
+FINAL-Exdodia;Hauptdeck;3;1030;Seven Tools of the Bandit;Sieben Werkzeuge des Banditen;Falle;;;03819470
+FINAL-Exdodia;Hauptdeck;1;1305;Solemn Wishes;Feierliche Wünsche;Falle;;;35346968
+FINAL-Exdodia;Hauptdeck;1;1425;Torrential Tribute;Reißender Tribut;Falle;;;53582587
+FINAL-Exdodia;Hauptdeck;1;1002;Trap Hole;Fallgrube;Falle;;;04206964
+FINAL-Exdodia;Fusion;2;379;Blue-Eyes Ultimate Dragon;Letzter blauäugiger Drache;Monster;4500;3800;
+FINAL-Exdodia;Fusion;2;1334;Thousand-Eyes Restrict;Tausendäugiges Opfer;Monster;0;0;63519819
+Laptop;Hauptdeck;1;742;Barrel Dragon;Pistolendrache;Monster;2600;2200;81480460
+Laptop;Hauptdeck;1;751;Jinzo;Jinzo;Monster;2400;1500;77585513
+Laptop;Hauptdeck;1;1344;Goblin Attack Force;Goblin Angriffstrupp;Monster;2300;0;78658564
+Laptop;Hauptdeck;1;366;Jirai Gumo;Jirai Gumo;Monster;2200;100;94773007
+Laptop;Hauptdeck;1;1350;The Fiend Megacyber;Der Unterweltler Mega-Cyber;Monster;2200;1200;66362965
+Laptop;Hauptdeck;1;1523;Zombyra the Dark;Zombyra, die Dunkle;Monster;2100;500;88472456
+Laptop;Hauptdeck;1;1254;Slate Warrior;Schieferkrieger;Monster;1900;400;78636495
+Laptop;Hauptdeck;2;1446;Marie the Fallen One;Maria, die Gefallene;Monster;1700;1200;57579381
+Laptop;Hauptdeck;1;796;Total Defense Shogun;Völlige-Abwehr-Shogun;Monster;1550;2500;75372290
+Laptop;Hauptdeck;1;1405;Revival Jam;Wiederbelebungsschleim;Monster;1500;500;31709826
+Laptop;Hauptdeck;1;1441;Cure Mermaid;Heilende Nixe;Monster;1500;800;85802526
+Laptop;Hauptdeck;1;735;Blast Sphere;Sprengbereich;Monster;1400;1400;26302522
+Laptop;Hauptdeck;1;573;Witch of the Black Forest;Hexe vom schwarzen Wald;Monster;1100;1200;78010363
+Laptop;Hauptdeck;1;47;Sangan;Sangan;Monster;1000;600;26202165
+Laptop;Hauptdeck;1;1049;Wall of Illusion;Wand der Illusionen;Monster;1000;1850;13945283
+Laptop;Hauptdeck;1;198;Penguin Knight;Pinguinritter;Monster;900;800;36039163
+Laptop;Hauptdeck;1;1106;Cyber Jar;Cyberdose;Monster;900;900;34124316
+Laptop;Hauptdeck;1;101;Mask of Darkness;Maske der Finsternis;Monster;900;400;28933734
+Laptop;Hauptdeck;1;1243;Ancient Lamp;Antike Lampe;Monster;900;1400;54912977
+Laptop;Hauptdeck;1;1163;Morphing Jar #2;Verwandlungskrug #2;Monster;800;700;79106360
+Laptop;Hauptdeck;1;1512;Summoner of Illusions;Bote der Illusionen;Monster;800;900;14644902
+Laptop;Hauptdeck;2;601;Penguin Soldier;Pinguinsoldat;Monster;750;500;93920745
+Laptop;Hauptdeck;2;561;Needle Worm;Nadelwurm;Monster;750;600;81843628
+Laptop;Hauptdeck;1;419;Cyber-Stein;Cyberkrug;Monster;700;500;69015963
+Laptop;Hauptdeck;2;590;Morphing Jar;Verwandlungskrug;Monster;700;600;33508719
+Laptop;Hauptdeck;2;1116;Spear Cretin;Speer-Idiot;Monster;500;500;58551308
+Laptop;Hauptdeck;1;427;Magician of Faith;Magier des Glaubens;Monster;300;400;31560081
+Laptop;Hauptdeck;1;474;Sinister Serpent;Böse Schlange;Monster;300;250;08131171
+Laptop;Hauptdeck;1;1107;Banisher of the Light;Verbanner des Lichts;Monster;100;2000;61528025
+Laptop;Hauptdeck;1;1545;Bait Doll;Köderpuppe;Zauber;;;07165085
+Laptop;Hauptdeck;1;1221;Card Destruction;Kartenzerstörung;Zauber;;;72892473
+Laptop;Hauptdeck;1;1027;Change of Heart;Überläufer;Zauber;;;04031928
+Laptop;Hauptdeck;1;335;Dark Hole;Schwarzes Loch;Zauber;;;53129443
+Laptop;Hauptdeck;1;1205;Exchange;Austausch;Zauber;;;05556668
+Laptop;Hauptdeck;1;1080;Giant Trunade;Riesen-Trunade;Zauber;;;42703248
+Laptop;Hauptdeck;1;968;Graceful Charity;Anmutige Barmherzigkeit;Zauber;;;79571449
+Laptop;Hauptdeck;1;671;Harpie's Feather Duster;Harpies Staubwedel;Zauber;;;18144506
+Laptop;Hauptdeck;1;1061;Heavy Storm;Schwerer Sturm;Zauber;;;19613556
+Laptop;Hauptdeck;1;1450;Mage Power;Magie-Kraft;Zauber;;;83746708
+Laptop;Hauptdeck;1;656;Megamorph;Megawandler;Zauber;;;22046459
+Laptop;Hauptdeck;1;1131;Messenger of Peace;Friedensbote;Zauber;;;44656491
+Laptop;Hauptdeck;1;1008;Monster Reborn;Wiedergeburt;Zauber;;;83764718
+Laptop;Hauptdeck;2;1079;Mystical Space Typhoon;Mystischer Raum-Taifun;Zauber;;;05318639
+Laptop;Hauptdeck;1;1157;Nobleman of Crossout;Adliger der Auslöschung;Zauber;;;71044499
+Laptop;Hauptdeck;1;1081;Painful Choice;Qual der Wahl;Zauber;;;74191942
+Laptop;Hauptdeck;1;1010;Pot of Greed;Topf der Gier;Zauber;;;55144522
+Laptop;Hauptdeck;1;336;Raigeki;Raigeki;Zauber;;;12580477
+Laptop;Hauptdeck;1;1902;Scapegoat;Sündenbock;Zauber;;;
+Laptop;Hauptdeck;1;1068;Snatch Steal;Schnappstahl;Zauber;;;45986603
+Laptop;Hauptdeck;1;1042;Sword of Deep-Seated;Schwert der Tiefliegenden;Zauber;;;98495314
+Laptop;Hauptdeck;1;347;Swords of Revealing Light;Verräterische Schwerter;Zauber;;;72302403
+Laptop;Hauptdeck;1;1538;The Dark Door;Dunkle Tür;Zauber;;;30606547
+Laptop;Hauptdeck;1;1159;The Shallow Grave;Seichtes Grab;Zauber;;;43434803
+Laptop;Hauptdeck;1;1449;United We Stand;Gemeinsam sind wir stark;Zauber;;;56747793
+Laptop;Hauptdeck;1;1552;Vengeful Bog Spirit;Rachsüchtiger Sumpfgeist;Zauber;;;95220856
+Laptop;Hauptdeck;1;1095;Call Of The Haunted;Ruf der Gejagten;Falle;;;97077563
+Laptop;Hauptdeck;1;1094;Dust Tornado;Staubtornado;Falle;;;60082869
+Laptop;Hauptdeck;1;1091;Graverobber;Grabräuber;Falle;;;61705417
+Laptop;Hauptdeck;1;1323;Gravity Bind;Schwerkraftbindung;Falle;;;85742772
+Laptop;Hauptdeck;1;1154;Imperial Order;Kaiserlicher Befehl;Falle;;;61740673
+Laptop;Hauptdeck;2;1029;Magic Jammer;Magische Störung;Falle;;;77414722
+Laptop;Hauptdeck;1;1038;Magic Thorn;Magischer Dorn;Falle;;;53119267
+Laptop;Hauptdeck;1;1056;Mirror Force;Spiegelkraft;Falle;;;44095762
+Laptop;Hauptdeck;1;960;Negate Attack;Angriff vereiteln;Falle;;;14315573
+Laptop;Hauptdeck;1;1045;Robbin' Goblin;Raubender Goblin;Falle;;;88279736
+Laptop;Hauptdeck;2;1030;Seven Tools of the Bandit;Sieben Werkzeuge des Banditen;Falle;;;03819470
+Laptop;Hauptdeck;1;1028;Solemn Judgment;Feierliches Urteil;Falle;;;41420027
+Laptop;Hauptdeck;2;1305;Solemn Wishes;Feierliche Wünsche;Falle;;;35346968
+Laptop;Hauptdeck;1;1425;Torrential Tribute;Reißender Tribut;Falle;;;53582587
+Laptop;Hauptdeck;1;1017;Ultimate Offering;Letztes Angebot;Falle;;;80604091
+Laptop;Hauptdeck;1;1055;Waboku;Waboku;Falle;;;12607053
+Laptop;Fusion;2;379;Blue-Eyes Ultimate Dragon;Letzter blauäugiger Drache;Monster;4500;3800;
+Laptop;Fusion;2;216;B. Skull Dragon;Schw. Totenkopfdrache;Monster;3200;2500;
+Laptop;Fusion;1;612;Twin-Headed Thunder Dragon;Doppelköpfiger Donnerdrache;Monster;2800;2100;54752875
+Laptop;Fusion;1;1526;The Last Warrior from Another Planet;Letzter Krieger eines anderen Planeten;Monster;2350;2300;86099788
+Laptop;Fusion;2;1334;Thousand-Eyes Restrict;Tausendäugiges Opfer;Monster;0;0;63519819
+Laptop;Side;1;170;Big Eye;Großes Auge;Monster;1200;1000;16768387
+Laptop;Side;1;365;Labyrinth Wall;Labyrinthmauern;Monster;0;3000;
+Laptop;Side;1;1549;Miracle Dig;Wundergrube;Zauber;;;06343408
+Laptop;Side;1;1230;Nightmare's Steelcage;Albtraum-Stahlkäfig;Zauber;;;58775978
+Laptop;Side;1;1162;Prohibition;Verbot;Zauber;;;43711255
+Laptop;Side;1;1024;Soul Release;Seelenerlöser;Zauber;;;05758500
+Laptop;Side;1;1150;Ceasefire;Waffenstillstand;Falle;;;36468556
+Laptop;Side;1;689;Fake Trap;Falsche Falle;Falle;;;03027001
+Laptop;Side;1;1321;Magic Drain;Magischer Abfluss;Falle;;;59344077
+Laptop;Side;1;939;Ring of Destruction;Glocke der Zerstörung;Falle;;;83555666
+Laptop;Side;1;1530;Royal Command;Königlicher Befehl;Falle;;;33950246
+Laptop;Side;1;1033;Royal Decree;Königlicher Erlass;Falle;;;51452091
+Laptop;Side;1;1096;Solomon's Lawbook;Salomons Gesetzbuch;Falle;;;23471572
+Laptop;Side;1;1090;Time Seal;Zeitsiegel;Falle;;;35316708
+Mixed;Hauptdeck;1;17;Left Leg of the Forbidden One;Linkes Bein der Verbotenen;Monster;200;300;44519536
+Mixed;Hauptdeck;1;18;Right Arm of the Forbidden One;Rechter Arm der Verbotenen;Monster;200;300;70903634
+Mixed;Hauptdeck;1;19;Left Arm of the Forbidden One;Linker Arm der Verbotenen;Monster;200;300;07902349
+Mixed;Hauptdeck;1;16;Right Leg of the Forbidden One;Rechtes Bein der Verbotenen;Monster;200;300;08124921
+Mixed;Hauptdeck;1;742;Barrel Dragon;Pistolendrache;Monster;2600;2200;81480460
+Mixed;Hauptdeck;1;751;Jinzo;Jinzo;Monster;2400;1500;77585513
+Mixed;Hauptdeck;1;1350;The Fiend Megacyber;Der Unterweltler Mega-Cyber;Monster;2200;1200;66362965
+Mixed;Hauptdeck;1;1254;Slate Warrior;Schieferkrieger;Monster;1900;400;78636495
+Mixed;Hauptdeck;1;1446;Marie the Fallen One;Maria, die Gefallene;Monster;1700;1200;57579381
+Mixed;Hauptdeck;1;573;Witch of the Black Forest;Hexe vom schwarzen Wald;Monster;1100;1200;78010363
+Mixed;Hauptdeck;1;1049;Wall of Illusion;Wand der Illusionen;Monster;1000;1850;13945283
+Mixed;Hauptdeck;1;20;Exodia the Forbidden One;Exodia, die Verbotene;Monster;1000;1000;33396948
+Mixed;Hauptdeck;1;101;Mask of Darkness;Maske der Finsternis;Monster;900;400;28933734
+Mixed;Hauptdeck;1;1106;Cyber Jar;Cyberdose;Monster;900;900;34124316
+Mixed;Hauptdeck;1;561;Needle Worm;Nadelwurm;Monster;750;600;81843628
+Mixed;Hauptdeck;1;601;Penguin Soldier;Pinguinsoldat;Monster;750;500;93920745
+Mixed;Hauptdeck;1;590;Morphing Jar;Verwandlungskrug;Monster;700;600;33508719
+Mixed;Hauptdeck;2;1116;Spear Cretin;Speer-Idiot;Monster;500;500;58551308
+Mixed;Hauptdeck;1;474;Sinister Serpent;Böse Schlange;Monster;300;250;08131171
+Mixed;Hauptdeck;1;427;Magician of Faith;Magier des Glaubens;Monster;300;400;31560081
+Mixed;Hauptdeck;1;1201;Big Shield Gardna;Großes Schild Gardna;Monster;100;2600;65240384
+Mixed;Hauptdeck;1;1071;Delinquent Duo;Verbrecher-Duo;Zauber;;;44763025
+Mixed;Hauptdeck;1;1313;Fairy Meteor Crush;Elfenmeteoreinschlag;Zauber;;;97687912
+Mixed;Hauptdeck;1;968;Graceful Charity;Anmutige Barmherzigkeit;Zauber;;;79571449
+Mixed;Hauptdeck;1;1063;Gravekeeper's Servant;Grabwächters Diener;Zauber;;;16762927
+Mixed;Hauptdeck;1;1221;Card Destruction;Kartenzerstörung;Zauber;;;72892473
+Mixed;Hauptdeck;1;1008;Monster Reborn;Wiedergeburt;Zauber;;;83764718
+Mixed;Hauptdeck;1;335;Dark Hole;Schwarzes Loch;Zauber;;;53129443
+Mixed;Hauptdeck;1;671;Harpie's Feather Duster;Harpies Staubwedel;Zauber;;;18144506
+Mixed;Hauptdeck;1;1450;Mage Power;Magie-Kraft;Zauber;;;83746708
+Mixed;Hauptdeck;1;1419;Mask of the Accursed;Maske der Verfluchten;Zauber;;;56948373
+Mixed;Hauptdeck;1;1205;Exchange;Austausch;Zauber;;;05556668
+Mixed;Hauptdeck;1;1130;Mystic Plasma Zone;Mystische Plasma-Zone;Zauber;;;18161786
+Mixed;Hauptdeck;1;1079;Mystical Space Typhoon;Mystischer Raum-Taifun;Zauber;;;05318639
+Mixed;Hauptdeck;1;1081;Painful Choice;Qual der Wahl;Zauber;;;74191942
+Mixed;Hauptdeck;1;336;Raigeki;Raigeki;Zauber;;;12580477
+Mixed;Hauptdeck;1;1902;Scapegoat;Sündenbock;Zauber;;;
+Mixed;Hauptdeck;1;1068;Snatch Steal;Schnappstahl;Zauber;;;45986603
+Mixed;Hauptdeck;1;1024;Soul Release;Seelenerlöser;Zauber;;;05758500
+Mixed;Hauptdeck;1;347;Swords of Revealing Light;Verräterische Schwerter;Zauber;;;72302403
+Mixed;Hauptdeck;1;1538;The Dark Door;Dunkle Tür;Zauber;;;30606547
+Mixed;Hauptdeck;1;1023;Tribute to The Doomed;Ehrung der Verdammten;Zauber;;;79759861
+Mixed;Hauptdeck;1;1147;Backup Soldier;Ersatzsoldat;Falle;;;36280194
+Mixed;Hauptdeck;1;1095;Call Of The Haunted;Ruf der Gejagten;Falle;;;97077563
+Mixed;Hauptdeck;1;1150;Ceasefire;Waffenstillstand;Falle;;;36468556
+Mixed;Hauptdeck;1;1323;Gravity Bind;Schwerkraftbindung;Falle;;;85742772
+Mixed;Hauptdeck;1;1154;Imperial Order;Kaiserlicher Befehl;Falle;;;61740673
+Mixed;Hauptdeck;1;1214;Magic Cylinder;Magischer Zylinder;Falle;;;62279055
+Mixed;Hauptdeck;2;1029;Magic Jammer;Magische Störung;Falle;;;77414722
+Mixed;Hauptdeck;1;1301;Michizure;Michizure;Falle;;;37580756
+Mixed;Hauptdeck;1;1056;Mirror Force;Spiegelkraft;Falle;;;44095762
+Mixed;Hauptdeck;1;960;Negate Attack;Angriff vereiteln;Falle;;;14315573
+Mixed;Hauptdeck;1;1045;Robbin' Goblin;Raubender Goblin;Falle;;;88279736
+Mixed;Hauptdeck;2;1030;Seven Tools of the Bandit;Sieben Werkzeuge des Banditen;Falle;;;03819470
+Mixed;Hauptdeck;2;1305;Solemn Wishes;Feierliche Wünsche;Falle;;;35346968
+Mixed;Hauptdeck;1;1425;Torrential Tribute;Reißender Tribut;Falle;;;53582587
+deck_Carl-2019;Hauptdeck;2;742;Barrel Dragon;Pistolendrache;Monster;2600;2200;81480460
+deck_Carl-2019;Hauptdeck;1;751;Jinzo;Jinzo;Monster;2400;1500;77585513
+deck_Carl-2019;Hauptdeck;1;1511;Kycoo the Ghost Destroyer;Kycoo, Geistzerstörer;Monster;1800;700;88240808
+deck_Carl-2019;Hauptdeck;3;1446;Marie the Fallen One;Maria, die Gefallene;Monster;1700;1200;57579381
+deck_Carl-2019;Hauptdeck;2;1441;Cure Mermaid;Heilende Nixe;Monster;1500;800;85802526
+deck_Carl-2019;Hauptdeck;2;735;Blast Sphere;Sprengbereich;Monster;1400;1400;26302522
+deck_Carl-2019;Hauptdeck;2;1432;Amazon Archer;Bogenschießende Amazone;Monster;1400;1000;91869203
+deck_Carl-2019;Hauptdeck;3;1434;Fire Princess;Feuerprinzessin;Monster;1300;1500;64752646
+deck_Carl-2019;Hauptdeck;1;255;Dimensional Warrior;Dimensionaler Krieger;Monster;1200;1000;37043180
+deck_Carl-2019;Hauptdeck;1;573;Witch of the Black Forest;Hexe vom schwarzen Wald;Monster;1100;1200;78010363
+deck_Carl-2019;Hauptdeck;1;47;Sangan;Sangan;Monster;1000;600;26202165
+deck_Carl-2019;Hauptdeck;3;1115;Nimble Momonga;Flinker Momonga;Monster;1000;100;22567609
+deck_Carl-2019;Hauptdeck;2;101;Mask of Darkness;Maske der Finsternis;Monster;900;400;28933734
+deck_Carl-2019;Hauptdeck;1;1243;Ancient Lamp;Antike Lampe;Monster;900;1400;54912977
+deck_Carl-2019;Hauptdeck;2;1163;Morphing Jar #2;Verwandlungskrug #2;Monster;800;700;79106360
+deck_Carl-2019;Hauptdeck;3;561;Needle Worm;Nadelwurm;Monster;750;600;81843628
+deck_Carl-2019;Hauptdeck;2;590;Morphing Jar;Verwandlungskrug;Monster;700;600;33508719
+deck_Carl-2019;Hauptdeck;1;500;Man-Eater Bug;Menschenfresserkäfer;Monster;450;600;54652250
+deck_Carl-2019;Hauptdeck;1;57;Kuriboh;Kuriboh;Monster;300;200;40640057
+deck_Carl-2019;Hauptdeck;2;427;Magician of Faith;Magier des Glaubens;Monster;300;400;31560081
+deck_Carl-2019;Hauptdeck;2;1107;Banisher of the Light;Verbanner des Lichts;Monster;100;2000;61528025
+deck_Carl-2019;Hauptdeck;2;1246;Copycat;Nachäffer;Monster;0;0;26376390
+deck_Carl-2019;Hauptdeck;1;335;Dark Hole;Schwarzes Loch;Zauber;;;53129443
+deck_Carl-2019;Hauptdeck;1;1001;Fissure;Spalt;Zauber;;;66788016
+deck_Carl-2019;Hauptdeck;1;1419;Mask of the Accursed;Maske der Verfluchten;Zauber;;;56948373
+deck_Carl-2019;Hauptdeck;1;968;Graceful Charity;Anmutige Barmherzigkeit;Zauber;;;79571449
+deck_Carl-2019;Hauptdeck;2;1011;Gravedigger Ghoul;Leichenfledderer;Zauber;;;82542267
+deck_Carl-2019;Hauptdeck;2;1063;Gravekeeper's Servant;Grabwächters Diener;Zauber;;;16762927
+deck_Carl-2019;Hauptdeck;1;671;Harpie's Feather Duster;Harpies Staubwedel;Zauber;;;18144506
+deck_Carl-2019;Hauptdeck;1;1450;Mage Power;Magie-Kraft;Zauber;;;83746708
+deck_Carl-2019;Hauptdeck;1;1221;Card Destruction;Kartenzerstörung;Zauber;;;72892473
+deck_Carl-2019;Hauptdeck;1;1008;Monster Reborn;Wiedergeburt;Zauber;;;83764718
+deck_Carl-2019;Hauptdeck;3;1079;Mystical Space Typhoon;Mystischer Raum-Taifun;Zauber;;;05318639
+deck_Carl-2019;Hauptdeck;1;1157;Nobleman of Crossout;Adliger der Auslöschung;Zauber;;;71044499
+deck_Carl-2019;Hauptdeck;1;1010;Pot of Greed;Topf der Gier;Zauber;;;55144522
+deck_Carl-2019;Hauptdeck;1;336;Raigeki;Raigeki;Zauber;;;12580477
+deck_Carl-2019;Hauptdeck;1;1024;Soul Release;Seelenerlöser;Zauber;;;05758500
+deck_Carl-2019;Hauptdeck;1;347;Swords of Revealing Light;Verräterische Schwerter;Zauber;;;72302403
+deck_Carl-2019;Hauptdeck;1;1056;Mirror Force;Spiegelkraft;Falle;;;44095762
+deck_Carl-2019;Hauptdeck;2;1533;Graverobber's Retribution;Grabräubers Strafe;Falle;;;33737664
+deck_Carl-2019;Hauptdeck;2;1323;Gravity Bind;Schwerkraftbindung;Falle;;;85742772
+deck_Carl-2019;Hauptdeck;1;1214;Magic Cylinder;Magischer Zylinder;Falle;;;62279055
+deck_Carl-2019;Hauptdeck;2;1098;Enchanted Javelin;Verzauberter Speer;Falle;;;96355986
+deck_Carl-2019;Hauptdeck;1;1150;Ceasefire;Waffenstillstand;Falle;;;36468556
+deck_Carl-2019;Hauptdeck;2;1092;Gift of The Mystical Elf;Gabe der Mystischen Elfe;Falle;;;98299011
+deck_Carl-2019;Hauptdeck;3;960;Negate Attack;Angriff vereiteln;Falle;;;14315573
+deck_Carl-2019;Hauptdeck;1;939;Ring of Destruction;Glocke der Zerstörung;Falle;;;83555666
+deck_Carl-2019;Hauptdeck;2;1305;Solemn Wishes;Feierliche Wünsche;Falle;;;35346968
+deck_Carl-2019;Hauptdeck;1;1017;Ultimate Offering;Letztes Angebot;Falle;;;80604091
+deck_Carl-2019;Hauptdeck;2;1029;Magic Jammer;Magische Störung;Falle;;;77414722
+deck_Carl-2019;Side;1;1350;The Fiend Megacyber;Der Unterweltler Mega-Cyber;Monster;2200;1200;66362965
+deck_Carl-2019;Side;1;1438;Dancing Fairy;Tanzender Elf;Monster;1700;1000;90925163
+deck_Carl-2019;Side;1;796;Total Defense Shogun;Völlige-Abwehr-Shogun;Monster;1550;2500;75372290
+deck_Carl-2019;Side;1;170;Big Eye;Großes Auge;Monster;1200;1000;16768387
+deck_Carl-2019;Side;1;88;Catapult Turtle;Katapult-Schildkröte;Monster;1000;2000;95727991
+deck_Carl-2019;Side;1;601;Penguin Soldier;Pinguinsoldat;Monster;750;500;93920745
+deck_Carl-2019;Side;1;421;Jinzo #7;Jinzo #7;Monster;500;400;32809211
+deck_Carl-2019;Side;1;1316;Monster Recovery;Monsterrettung;Zauber;;;93108433
+deck_Carl-2019;Side;1;1159;The Shallow Grave;Seichtes Grab;Zauber;;;43434803
+deck_Carl-2019;Side;1;1078;Chain Energy;Kettenenergie;Zauber;;;79323590
+deck_Carl-2019;Side;1;1011;Gravedigger Ghoul;Leichenfledderer;Zauber;;;82542267
+deck_Carl-2019;Side;1;1902;Scapegoat;Sündenbock;Zauber;;;
+deck_Carl-2019;Side;1;1033;Royal Decree;Königlicher Erlass;Falle;;;51452091
+deck_Carl-2019;Side;1;1142;Forced Requisition;Zwangsanforderung;Falle;;;74923978
+deck_Carl;Hauptdeck;2;742;Barrel Dragon;Pistolendrache;Monster;2600;2200;81480460
+deck_Carl;Hauptdeck;1;751;Jinzo;Jinzo;Monster;2400;1500;77585513
+deck_Carl;Hauptdeck;1;1511;Kycoo the Ghost Destroyer;Kycoo, Geistzerstörer;Monster;1800;700;88240808
+deck_Carl;Hauptdeck;3;1446;Marie the Fallen One;Maria, die Gefallene;Monster;1700;1200;57579381
+deck_Carl;Hauptdeck;2;1441;Cure Mermaid;Heilende Nixe;Monster;1500;800;85802526
+deck_Carl;Hauptdeck;2;735;Blast Sphere;Sprengbereich;Monster;1400;1400;26302522
+deck_Carl;Hauptdeck;2;1432;Amazon Archer;Bogenschießende Amazone;Monster;1400;1000;91869203
+deck_Carl;Hauptdeck;3;1434;Fire Princess;Feuerprinzessin;Monster;1300;1500;64752646
+deck_Carl;Hauptdeck;1;255;Dimensional Warrior;Dimensionaler Krieger;Monster;1200;1000;37043180
+deck_Carl;Hauptdeck;1;573;Witch of the Black Forest;Hexe vom schwarzen Wald;Monster;1100;1200;78010363
+deck_Carl;Hauptdeck;1;47;Sangan;Sangan;Monster;1000;600;26202165
+deck_Carl;Hauptdeck;3;1115;Nimble Momonga;Flinker Momonga;Monster;1000;100;22567609
+deck_Carl;Hauptdeck;2;101;Mask of Darkness;Maske der Finsternis;Monster;900;400;28933734
+deck_Carl;Hauptdeck;1;1243;Ancient Lamp;Antike Lampe;Monster;900;1400;54912977
+deck_Carl;Hauptdeck;2;1163;Morphing Jar #2;Verwandlungskrug #2;Monster;800;700;79106360
+deck_Carl;Hauptdeck;3;561;Needle Worm;Nadelwurm;Monster;750;600;81843628
+deck_Carl;Hauptdeck;2;590;Morphing Jar;Verwandlungskrug;Monster;700;600;33508719
+deck_Carl;Hauptdeck;1;500;Man-Eater Bug;Menschenfresserkäfer;Monster;450;600;54652250
+deck_Carl;Hauptdeck;1;57;Kuriboh;Kuriboh;Monster;300;200;40640057
+deck_Carl;Hauptdeck;2;427;Magician of Faith;Magier des Glaubens;Monster;300;400;31560081
+deck_Carl;Hauptdeck;2;1107;Banisher of the Light;Verbanner des Lichts;Monster;100;2000;61528025
+deck_Carl;Hauptdeck;2;1246;Copycat;Nachäffer;Monster;0;0;26376390
+deck_Carl;Hauptdeck;1;335;Dark Hole;Schwarzes Loch;Zauber;;;53129443
+deck_Carl;Hauptdeck;1;1001;Fissure;Spalt;Zauber;;;66788016
+deck_Carl;Hauptdeck;1;1419;Mask of the Accursed;Maske der Verfluchten;Zauber;;;56948373
+deck_Carl;Hauptdeck;1;968;Graceful Charity;Anmutige Barmherzigkeit;Zauber;;;79571449
+deck_Carl;Hauptdeck;2;1011;Gravedigger Ghoul;Leichenfledderer;Zauber;;;82542267
+deck_Carl;Hauptdeck;2;1063;Gravekeeper's Servant;Grabwächters Diener;Zauber;;;16762927
+deck_Carl;Hauptdeck;1;671;Harpie's Feather Duster;Harpies Staubwedel;Zauber;;;18144506
+deck_Carl;Hauptdeck;1;1450;Mage Power;Magie-Kraft;Zauber;;;83746708
+deck_Carl;Hauptdeck;1;1221;Card Destruction;Kartenzerstörung;Zauber;;;72892473
+deck_Carl;Hauptdeck;1;1008;Monster Reborn;Wiedergeburt;Zauber;;;83764718
+deck_Carl;Hauptdeck;3;1079;Mystical Space Typhoon;Mystischer Raum-Taifun;Zauber;;;05318639
+deck_Carl;Hauptdeck;1;1157;Nobleman of Crossout;Adliger der Auslöschung;Zauber;;;71044499
+deck_Carl;Hauptdeck;1;1010;Pot of Greed;Topf der Gier;Zauber;;;55144522
+deck_Carl;Hauptdeck;1;336;Raigeki;Raigeki;Zauber;;;12580477
+deck_Carl;Hauptdeck;1;1024;Soul Release;Seelenerlöser;Zauber;;;05758500
+deck_Carl;Hauptdeck;1;347;Swords of Revealing Light;Verräterische Schwerter;Zauber;;;72302403
+deck_Carl;Hauptdeck;1;1056;Mirror Force;Spiegelkraft;Falle;;;44095762
+deck_Carl;Hauptdeck;2;1533;Graverobber's Retribution;Grabräubers Strafe;Falle;;;33737664
+deck_Carl;Hauptdeck;2;1323;Gravity Bind;Schwerkraftbindung;Falle;;;85742772
+deck_Carl;Hauptdeck;1;1214;Magic Cylinder;Magischer Zylinder;Falle;;;62279055
+deck_Carl;Hauptdeck;2;1098;Enchanted Javelin;Verzauberter Speer;Falle;;;96355986
+deck_Carl;Hauptdeck;1;1150;Ceasefire;Waffenstillstand;Falle;;;36468556
+deck_Carl;Hauptdeck;2;1092;Gift of The Mystical Elf;Gabe der Mystischen Elfe;Falle;;;98299011
+deck_Carl;Hauptdeck;3;960;Negate Attack;Angriff vereiteln;Falle;;;14315573
+deck_Carl;Hauptdeck;1;939;Ring of Destruction;Glocke der Zerstörung;Falle;;;83555666
+deck_Carl;Hauptdeck;2;1305;Solemn Wishes;Feierliche Wünsche;Falle;;;35346968
+deck_Carl;Hauptdeck;1;1017;Ultimate Offering;Letztes Angebot;Falle;;;80604091
+deck_Carl;Hauptdeck;2;1029;Magic Jammer;Magische Störung;Falle;;;77414722
+deck_Carl;Side;1;1350;The Fiend Megacyber;Der Unterweltler Mega-Cyber;Monster;2200;1200;66362965
+deck_Carl;Side;1;1438;Dancing Fairy;Tanzender Elf;Monster;1700;1000;90925163
+deck_Carl;Side;1;796;Total Defense Shogun;Völlige-Abwehr-Shogun;Monster;1550;2500;75372290
+deck_Carl;Side;1;170;Big Eye;Großes Auge;Monster;1200;1000;16768387
+deck_Carl;Side;1;88;Catapult Turtle;Katapult-Schildkröte;Monster;1000;2000;95727991
+deck_Carl;Side;1;601;Penguin Soldier;Pinguinsoldat;Monster;750;500;93920745
+deck_Carl;Side;1;421;Jinzo #7;Jinzo #7;Monster;500;400;32809211
+deck_Carl;Side;1;1316;Monster Recovery;Monsterrettung;Zauber;;;93108433
+deck_Carl;Side;1;1159;The Shallow Grave;Seichtes Grab;Zauber;;;43434803
+deck_Carl;Side;1;1078;Chain Energy;Kettenenergie;Zauber;;;79323590
+deck_Carl;Side;1;1011;Gravedigger Ghoul;Leichenfledderer;Zauber;;;82542267
+deck_Carl;Side;1;1902;Scapegoat;Sündenbock;Zauber;;;
+deck_Carl;Side;1;1033;Royal Decree;Königlicher Erlass;Falle;;;51452091
+deck_Carl;Side;1;1142;Forced Requisition;Zwangsanforderung;Falle;;;74923978
