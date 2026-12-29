@@ -6,7 +6,7 @@ Von <select id="a"></select> → nach <select id="b"></select><p>
 <main></main><script>
 const [cards,decks]=DATEN, el=id=>document.getElementById(id)
 for(let id of ['a','b'])for(let n of Object.keys(decks))el(id).add(new Option(n,n))
-el('a').value='AsbisDeck2025';el('b').value='Laptop'
+el('a').value='AsbisDeck2025';el('b').value='AsbisDeck2026'
 function render(){
 let html=''
 for(let [j,z] of ['Hauptdeck','Fusion','Side Deck'].entries()){

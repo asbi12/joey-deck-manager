@@ -1,6 +1,6 @@
 # Joey the Passion · Deckarchiv
 
-Vergleich.html im Browser öffnen. Die Zahlen über den Tabellen beziehen sich auf den ganzen Bereich, auch bei aktiver Suche. Für eine einzelne Deckliste auf beiden Seiten dasselbe Deck wählen. Laptop.ydc ist eine Kopie der aktiven deck.ydc. Die übrigen Dateien stammen aus Power of Chaos Common. Jahreszahlen in Namen belegen keine zeitliche Abstammung.
+Vergleich.html im Browser öffnen. Die Zahlen über den Tabellen beziehen sich auf den ganzen Bereich, auch bei aktiver Suche. Für eine einzelne Deckliste auf beiden Seiten dasselbe Deck wählen. `AsbisDeck2026.ydc` (früher `Laptop.ydc`) stammt aus der aktiven `deck.ydc` des Laptops. Asbi hat Spieler und Jahr 2026 bestätigt. Ein späterer Stand ist möglich. Die übrigen Dateien stammen aus Power of Chaos Common. Jahreszahlen in Namen belegen keine zeitliche Abstammung.
 
 ## Weitere Stände
 Neue .ydc unter einem eindeutigen Namen in Decks ablegen und im Archivordner `python3 vergleich.py` ausführen. Anschließend Änderungen mit Git festhalten. Python 3 benötigt keine Zusatzpakete.
@@ -15,4 +15,4 @@ Optional erzeugt `python3 katalog.py "/Pfad/zur/data.dat"` den Katalog für dies
 
 `python3 einordnen.py datei1.ydc datei2.ydc` liest die Dateien ohne Import. Die Trefferquote zählt gemeinsame Kopien je Bereich und teilt durch die Summe der jeweils größeren Bereichsgrößen. Eine separate Quote gilt nur fürs Hauptdeck. Bytegleich prüft zusätzlich die Reihenfolge.
 
-Zeitstempel.csv dokumentiert die Änderungszeiten der inhaltsgleichen Originale bei der Bestandsaufnahme. Kopieren oder erneutes Speichern kann sie verändern. Die Reihenfolge 2020 → 2023V4 → 2024V0 → 2024V1 → 2025 → Laptop ist eine Arbeitshypothese. Bei unbekannten Decks zählt das Skript pro Intervall, wie viele Änderungen über den direkten Weg hinaus nötig wären. Ein Austausch, Einfügen oder Entfernen zählt je Bereich einmal. Null bedeutet, dass der Stand auf einem kürzesten Weg liegt. Das beweist weder Datum noch Abstammung. Auch unabhängige Varianten können ähnlich sein.
+Zeitstempel.csv dokumentiert die Änderungszeiten der inhaltsgleichen Originale bei der Bestandsaufnahme. Kopieren oder erneutes Speichern kann sie verändern. Die Reihenfolge 2020 → 2023V4 → 2024V0 → 2024V1 → 2025 → 2026 ist eine Arbeitshypothese. Bei unbekannten Decks zählt das Skript pro Intervall, wie viele Änderungen über den direkten Weg hinaus nötig wären. Ein Austausch, Einfügen oder Entfernen zählt je Bereich einmal. Null bedeutet, dass der Stand auf einem kürzesten Weg liegt. Das beweist weder Datum noch Abstammung. Auch unabhängige Varianten können ähnlich sein.

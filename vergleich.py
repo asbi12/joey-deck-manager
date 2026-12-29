@@ -17,7 +17,7 @@ with open('Decklisten.csv','w',encoding='utf-8-sig') as file:
    j+=2+2*n
    for x,k in c.items():w.writerow([p.stem,zone,k,x,*cards[x]])
   assert j==len(b)
-a=decks['Laptop'][0]
+a=decks['AsbisDeck2026'][0]
 print(len(a),Counter(cards[x][2] for x in a.elements()))
 for key,(b,*_) in decks.items():
  n=sum((a&b).values())

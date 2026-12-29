@@ -51,7 +51,7 @@ def vergleichen(path):
 
 
 archiv = {p.stem: lesen(p) for p in Path(__file__).with_name('Decks').glob('*.ydc')}
-reihe = 'AsbisDeck2020 AsbisDeck2023V4 AsbisDeck2024V0 AsbisDeck2024V1 AsbisDeck2025 Laptop'.split()
+reihe = 'AsbisDeck2020 AsbisDeck2023V4 AsbisDeck2024V0 AsbisDeck2024V1 AsbisDeck2025 AsbisDeck2026'.split()
 if __name__ == '__main__':
     for arg in sys.argv[1:]:
         try:
