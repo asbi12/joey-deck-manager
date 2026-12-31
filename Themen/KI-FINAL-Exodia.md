@@ -1,6 +1,6 @@
-# FINAL × Exodia · Testdeck 1
+# KI-FINAL-Exodia · Exodia, die Generierte
 
-[Deckdatei](../Decks/FINAL-Exodia.ydc) · [Kartenliste](FINAL-Exodia.txt)
+[Deckdatei](../Decks/KI-FINAL-Exodia.ydc) · [Kartenliste](KI-FINAL-Exodia.txt)
 
 Eigenentwurf für Joey the Passion. 45 Karten mit 20 Monstern, 15 Zaubern und 10 Fallen. Keine Fusionen. 15 Karten zum Wechseln. Alle Karten wurden mit card_pack und den englischen Kartentexten der lokalen Spielversion geprüft. Import und Gewinnquote im Spiel sind offen. Die drei Carl-Decks dienten als konkrete Gegnerprofile.
 
@@ -44,7 +44,24 @@ Jede Zeile geht vom ursprünglichen Deck aus. Bei mehreren Gefahren zuerst die h
 Im Projektordner mit Python 3 und einem freien Zieldateinamen ausführen.
 
 ```sh
-python3 bauen.py Themen/FINAL-Exodia.txt Testdeck.ydc
+python3 bauen.py Themen/KI-FINAL-Exodia.txt Testdeck.ydc
 ```
 
 Der Generator prüft Namen, allgemeine Stückzahlen und Rücklesen. Spielinterne Limitierungen und die eigene Kartensammlung müssen beim Import geprüft werden.
+
+## Vergleich mit dem Klassiker
+
+Der Klassiker [FINAL-Exdodia](../Decks/FINAL-Exdodia.ydc) hat 60 Hauptdeckkarten, vier Fusionen und kein Side Deck. Der KI-Entwurf hat 45 Hauptdeckkarten und 15 Wechselkarten.
+
+| Mindestens ein Treffer in sechs Karten | Klassiker | KI |
+|---|---:|---:|
+| Destiny Board | 10,0 % | 25,2 % |
+| Exodia-Teil | 42,1 % | 52,9 % |
+| Sangan oder Witch of the Black Forest | 19,2 % | 25,2 % |
+| Spirit Message | 35,1 % | 44,8 % |
+
+Annahme für jede Zeile ist eine gleichmäßig gemischte Liste ohne zusätzliche Effekte. Bei N Karten und K Treffern beträgt die Chance 1 − C(N−K, 6) / C(N, 6). Die Werte beschreiben den Zugriff, keine Siegquoten.
+
+**Gegen Carl** würde ich die KI-Version testen. Zwei Kycoos schützen den Friedhof. Zwei Magician of Faith holen Buchstaben zurück, Mask of Darkness die Tafel. Beide Decks haben zwei Backup Soldier. Der Klassiker kann mit Painful Choice gezielt den Friedhof füllen und so die Falle vorbereiten. Im KI-Deck kann sie trotz früherem Ziehen länger unspielbar bleiben.
+
+**Gegen Angriffsdruck** bietet der Klassiker mit zwei Nightmare's Steelcage, Gravity Bind und drei Negate Attack mehr Zeitgewinn im Hauptdeck. Seine 15 zusätzlichen Karten helfen auch gegen Deckzerstörung. Die KI-Version hat zwei Waboku, zieht aber häufiger Buchstaben vor der Tafel. Gegen Effektschaden kann der LP-Preis von Solemn Judgment gefährlich werden.
