@@ -28,3 +28,5 @@ Der Fund teilt 72 von 80 Hauptdeckkarten mit 2019 und 78 mit 2026. Wie 2019 enth
 [KI-FINAL-Exodia · Exodia, die Generierte](Themen/KI-FINAL-Exodia.md) ist ein separat erstelltes Testdeck. Es gehört zu keiner historischen Spielerreihe.
 
 Der Klassiker [FINAL-Exdodia](Decks/FINAL-Exdodia.ydc) behält seinen historischen Dateinamen. [Vergleich beider Versionen](Themen/KI-FINAL-Exodia.md#vergleich-mit-dem-klassiker)
+
+[KI-FINAL-Exodia V2](Themen/KI-FINAL-Exodia-V2.md) reagiert auf die ersten Joey-Testduelle mit der KI-Version.

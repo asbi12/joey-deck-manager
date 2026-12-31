@@ -794,6 +794,58 @@ FINAL-Exdodia;Hauptdeck;1;1425;Torrential Tribute;Reißender Tribut;Falle;;;5358
 FINAL-Exdodia;Hauptdeck;1;1002;Trap Hole;Fallgrube;Falle;;;04206964
 FINAL-Exdodia;Fusion;2;379;Blue-Eyes Ultimate Dragon;Letzter blauäugiger Drache;Monster;4500;3800;
 FINAL-Exdodia;Fusion;2;1334;Thousand-Eyes Restrict;Tausendäugiges Opfer;Monster;0;0;63519819
+KI-FINAL-Exodia-V2;Hauptdeck;1;20;Exodia the Forbidden One;Exodia, die Verbotene;Monster;1000;1000;33396948
+KI-FINAL-Exodia-V2;Hauptdeck;1;19;Left Arm of the Forbidden One;Linker Arm der Verbotenen;Monster;200;300;07902349
+KI-FINAL-Exodia-V2;Hauptdeck;1;18;Right Arm of the Forbidden One;Rechter Arm der Verbotenen;Monster;200;300;70903634
+KI-FINAL-Exodia-V2;Hauptdeck;1;17;Left Leg of the Forbidden One;Linkes Bein der Verbotenen;Monster;200;300;44519536
+KI-FINAL-Exodia-V2;Hauptdeck;1;16;Right Leg of the Forbidden One;Rechtes Bein der Verbotenen;Monster;200;300;08124921
+KI-FINAL-Exodia-V2;Hauptdeck;1;47;Sangan;Sangan;Monster;1000;600;26202165
+KI-FINAL-Exodia-V2;Hauptdeck;1;573;Witch of the Black Forest;Hexe vom schwarzen Wald;Monster;1100;1200;78010363
+KI-FINAL-Exodia-V2;Hauptdeck;3;73;Giant Soldier of Stone;Riesen-Steinsoldat;Monster;1300;2000;13039848
+KI-FINAL-Exodia-V2;Hauptdeck;2;1402;Humanoid Slime;Menschlicher Schleim;Monster;800;2000;46821314
+KI-FINAL-Exodia-V2;Hauptdeck;2;366;Jirai Gumo;Jirai Gumo;Monster;2200;100;94773007
+KI-FINAL-Exodia-V2;Hauptdeck;2;1523;Zombyra the Dark;Zombyra, die Dunkle;Monster;2100;500;88472456
+KI-FINAL-Exodia-V2;Hauptdeck;1;1350;The Fiend Megacyber;Der Unterweltler Mega-Cyber;Monster;2200;1200;66362965
+KI-FINAL-Exodia-V2;Hauptdeck;1;751;Jinzo;Jinzo;Monster;2400;1500;77585513
+KI-FINAL-Exodia-V2;Hauptdeck;1;1511;Kycoo the Ghost Destroyer;Kycoo, Geistzerstörer;Monster;1800;700;88240808
+KI-FINAL-Exodia-V2;Hauptdeck;2;1115;Nimble Momonga;Flinker Momonga;Monster;1000;100;22567609
+KI-FINAL-Exodia-V2;Hauptdeck;2;1525;Maryokutai;Maryokutai;Monster;900;900;71466592
+KI-FINAL-Exodia-V2;Hauptdeck;2;427;Magician of Faith;Magier des Glaubens;Monster;300;400;31560081
+KI-FINAL-Exodia-V2;Hauptdeck;1;101;Mask of Darkness;Maske der Finsternis;Monster;900;400;28933734
+KI-FINAL-Exodia-V2;Hauptdeck;1;601;Penguin Soldier;Pinguinsoldat;Monster;750;500;93920745
+KI-FINAL-Exodia-V2;Hauptdeck;1;1541;"Spirit Message ""I""";Geisternachricht „I“;Zauber;;;31893528
+KI-FINAL-Exodia-V2;Hauptdeck;1;1542;"Spirit Message ""N""";Geisternachricht „N“;Zauber;;;67287533
+KI-FINAL-Exodia-V2;Hauptdeck;1;1543;"Spirit Message ""A""";Geisternachricht „A“;Zauber;;;94772232
+KI-FINAL-Exodia-V2;Hauptdeck;1;1544;"Spirit Message ""L""";Geisternachricht „L“;Zauber;;;30170981
+KI-FINAL-Exodia-V2;Hauptdeck;1;1010;Pot of Greed;Topf der Gier;Zauber;;;55144522
+KI-FINAL-Exodia-V2;Hauptdeck;1;968;Graceful Charity;Anmutige Barmherzigkeit;Zauber;;;79571449
+KI-FINAL-Exodia-V2;Hauptdeck;1;1008;Monster Reborn;Wiedergeburt;Zauber;;;83764718
+KI-FINAL-Exodia-V2;Hauptdeck;1;347;Swords of Revealing Light;Verräterische Schwerter;Zauber;;;72302403
+KI-FINAL-Exodia-V2;Hauptdeck;1;336;Raigeki;Raigeki;Zauber;;;12580477
+KI-FINAL-Exodia-V2;Hauptdeck;1;335;Dark Hole;Schwarzes Loch;Zauber;;;53129443
+KI-FINAL-Exodia-V2;Hauptdeck;1;671;Harpie's Feather Duster;Harpies Staubwedel;Zauber;;;18144506
+KI-FINAL-Exodia-V2;Hauptdeck;1;1027;Change of Heart;Überläufer;Zauber;;;04031928
+KI-FINAL-Exodia-V2;Hauptdeck;1;1042;Sword of Deep-Seated;Schwert der Tiefliegenden;Zauber;;;98495314
+KI-FINAL-Exodia-V2;Hauptdeck;2;1528;Destiny Board;Schicksalstafel;Falle;;;94212438
+KI-FINAL-Exodia-V2;Hauptdeck;2;1147;Backup Soldier;Ersatzsoldat;Falle;;;36280194
+KI-FINAL-Exodia-V2;Hauptdeck;3;1029;Magic Jammer;Magische Störung;Falle;;;77414722
+KI-FINAL-Exodia-V2;Hauptdeck;2;1028;Solemn Judgment;Feierliches Urteil;Falle;;;41420027
+KI-FINAL-Exodia-V2;Hauptdeck;1;1056;Mirror Force;Spiegelkraft;Falle;;;44095762
+KI-FINAL-Exodia-V2;Side;1;1062;Gryphon Wing;Greifflügel;Falle;;;55608151
+KI-FINAL-Exodia-V2;Side;1;1030;Seven Tools of the Bandit;Sieben Werkzeuge des Banditen;Falle;;;03819470
+KI-FINAL-Exodia-V2;Side;1;1525;Maryokutai;Maryokutai;Monster;900;900;71466592
+KI-FINAL-Exodia-V2;Side;1;744;Panther Warrior;Pantherkrieger;Monster;2000;1600;42035044
+KI-FINAL-Exodia-V2;Side;1;1230;Nightmare's Steelcage;Albtraum-Stahlkäfig;Zauber;;;58775978
+KI-FINAL-Exodia-V2;Side;1;1079;Mystical Space Typhoon;Mystischer Raum-Taifun;Zauber;;;05318639
+KI-FINAL-Exodia-V2;Side;1;1511;Kycoo the Ghost Destroyer;Kycoo, Geistzerstörer;Monster;1800;700;88240808
+KI-FINAL-Exodia-V2;Side;1;198;Penguin Knight;Pinguinritter;Monster;900;800;36039163
+KI-FINAL-Exodia-V2;Side;1;1549;Miracle Dig;Wundergrube;Zauber;;;06343408
+KI-FINAL-Exodia-V2;Side;1;1157;Nobleman of Crossout;Adliger der Auslöschung;Zauber;;;71044499
+KI-FINAL-Exodia-V2;Side;1;1159;The Shallow Grave;Seichtes Grab;Zauber;;;43434803
+KI-FINAL-Exodia-V2;Side;1;1541;"Spirit Message ""I""";Geisternachricht „I“;Zauber;;;31893528
+KI-FINAL-Exodia-V2;Side;1;1542;"Spirit Message ""N""";Geisternachricht „N“;Zauber;;;67287533
+KI-FINAL-Exodia-V2;Side;1;1543;"Spirit Message ""A""";Geisternachricht „A“;Zauber;;;94772232
+KI-FINAL-Exodia-V2;Side;1;1544;"Spirit Message ""L""";Geisternachricht „L“;Zauber;;;30170981
 KI-FINAL-Exodia;Hauptdeck;1;20;Exodia the Forbidden One;Exodia, die Verbotene;Monster;1000;1000;33396948
 KI-FINAL-Exodia;Hauptdeck;1;19;Left Arm of the Forbidden One;Linker Arm der Verbotenen;Monster;200;300;07902349
 KI-FINAL-Exodia;Hauptdeck;1;18;Right Arm of the Forbidden One;Rechter Arm der Verbotenen;Monster;200;300;70903634
