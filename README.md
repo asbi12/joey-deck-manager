@@ -1,6 +1,6 @@
 # Joey the Passion · Deckarchiv
 
-Vergleich.html im Browser öffnen. Die Zahlen über den Tabellen beziehen sich auf den ganzen Bereich, auch bei aktiver Suche. Für eine einzelne Deckliste auf beiden Seiten dasselbe Deck wählen. `AsbisDeck2026.ydc` (früher `Laptop.ydc`) stammt aus der aktiven `deck.ydc` des Laptops. Asbi hat Spieler und Jahr 2026 bestätigt. Ein späterer Stand ist möglich. Die übrigen Dateien außer dem PC-Fund von Carl stammen aus Power of Chaos Common. Jahreszahlen in Namen belegen keine zeitliche Abstammung.
+Vergleich.html im Browser öffnen. Die Zahlen über den Tabellen beziehen sich auf den ganzen Bereich, auch bei aktiver Suche. Für eine einzelne Deckliste auf beiden Seiten dasselbe Deck wählen. `AsbisDeck2026.ydc` (früher `Laptop.ydc`) stammt aus der aktiven `deck.ydc` des Laptops. Asbi hat Spieler und Jahr 2026 bestätigt. Ein späterer Stand ist möglich. Die übrigen historischen Dateien außer dem PC-Fund von Carl stammen aus Power of Chaos Common. Jahreszahlen in Namen belegen keine zeitliche Abstammung.
 
 ## Weitere Stände
 Neue .ydc unter einem eindeutigen Namen in Decks ablegen und im Archivordner `python3 vergleich.py` ausführen. Anschließend Änderungen mit Git festhalten. Python 3 benötigt keine Zusatzpakete.
@@ -22,3 +22,7 @@ Zeitstempel.csv dokumentiert die Änderungszeiten der inhaltsgleichen Originale 
 `deck_Carl` (2019) → `CarlDeck_2024-10` → `CarlDeck2026` ist die plausible Reihenfolge. Der mittlere Stand stammt von Carls PC. Oktober 2024 steht im Dateinamen und ist zeitlich unbestätigt. Der lokale Änderungszeitpunkt der Downloadkopie belegt kein Erstellungsdatum.
 
 Der Fund teilt 72 von 80 Hauptdeckkarten mit 2019 und 78 mit 2026. Wie 2019 enthält er dreimal Negate Attack im Hauptdeck. Alle sechs Fusionen stimmen mit 2026 überein. Im Vergleich zum Fund liegen 2026 Fire Sorcerer im Hauptdeck sowie Parasite Paracide und eine Kopie von Negate Attack im Side Deck. Burning Land, Respect Play und The Emperor's Holiday ersetzen im Gesamtbestand Greenkappa, Magic-Arm Shield und Cannon Soldier.
+
+## Eigenentwürfe
+
+[FINAL × Exodia](Themen/FINAL-Exodia.md) ist ein separat erstelltes Testdeck. Es gehört zu keiner historischen Spielerreihe.
