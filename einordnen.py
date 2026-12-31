@@ -40,7 +40,12 @@ def vergleichen(path):
         print(f'{name:24} {k}/{n} {k/max(n,1):.2%}   {s}/{t} {s/max(t,1):.2%} {status}')
     if min(rows)[0] == 0:
         return
-    print('Mögliche Intervalle der Asbi-Reihe nach zusätzlichen Änderungen')
+    for name, folge in [('Carl', carl), ('Asbi', reihe)]:
+        print(f'Mögliche Intervalle der {name}-Reihe nach zusätzlichen Änderungen')
+        intervalle(a, folge)
+
+
+def intervalle(a, reihe):
     scores = []
     for l, r in zip(reihe, reihe[1:]):
         x, y = archiv[l][1], archiv[r][1]
@@ -51,6 +56,7 @@ def vergleichen(path):
 
 
 archiv = {p.stem: lesen(p) for p in Path(__file__).with_name('Decks').glob('*.ydc')}
+carl = ['deck_Carl', 'CarlDeck_2024-10', 'CarlDeck2026']
 reihe = 'AsbisDeck2020 AsbisDeck2023V4 AsbisDeck2024V0 AsbisDeck2024V1 AsbisDeck2025 AsbisDeck2026'.split()
 if __name__ == '__main__':
     for arg in sys.argv[1:]:
