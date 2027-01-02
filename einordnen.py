@@ -36,8 +36,9 @@ def vergleichen(path):
         d = abstand(a, b)
         status = 'bytegleich' if raw == original else 'deckgleich' if not d else ''
         rows.append((d/max(total, 1), name, common, n, total-d, total, status))
+    breite = max(map(len, archiv))
     for _, name, k, n, s, t, status in sorted(rows):
-        print(f'{name:24} {k}/{n} {k/max(n,1):.2%}   {s}/{t} {s/max(t,1):.2%} {status}')
+        print(f'{name:{breite}} {k}/{n} {k/max(n,1):.2%}   {s}/{t} {s/max(t,1):.2%} {status}')
     if min(rows)[0] == 0:
         return
     for name, folge in [('Carl', carl), ('Asbi', reihe)]:
@@ -57,7 +58,11 @@ def intervalle(a, reihe):
 
 archiv = {p.stem: lesen(p) for p in Path(__file__).with_name('Decks').glob('*.ydc')}
 carl = ['deck_Carl', 'CarlDeck_2024-10', 'CarlDeck2026']
-reihe = 'AsbisDeck2020 AsbisDeck2023V4 AsbisDeck2024V0 AsbisDeck2024V1 AsbisDeck2025 AsbisDeck2026'.split()
+# Die 2026er-Spielvariante ohne verbotene Karten gehört nur in den direkten Vergleich.
+reihe = [
+    'AsbisDeck2020', 'AsbisDeck2023HDD1', 'AsbisDeck2023HDD2', 'AsbisDeck2023V4',
+    'AsbisDeck2024V0', 'AsbisDeck2024V1', 'AsbisDeck2025', 'AsbisDeck2026',
+]
 if __name__ == '__main__':
     for arg in sys.argv[1:]:
         try:
